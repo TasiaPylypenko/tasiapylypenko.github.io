@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dancebit case study — Tetiana Pylypenko</title>
+<meta name="description" content="Dancebit at Gismart: a design system built by hand, a full redesign grounded in user interviews, and a Shorts tab that won its A/B test.">
+<meta property="og:title" content="Dancebit: making a dance app feel like dancing">
+<meta property="og:description" content="A design system, a full redesign and a Shorts tab that won its A/B test.">
+<meta property="og:type" content="article">
+<meta name="theme-color" content="#F4F1EC">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Quicksand:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/site.css?v=20261130e">
+<script>document.documentElement.className = 'js';</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-hook" viewBox="0 0 24 24"><path d="M5 4V10C5 12.8 7.2 15 10 15H19M15.5 18.5L19 15L15.5 11.5" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <!-- the same hook drawn in the brand gradient, for the Let's talk button -->
+  <defs><linearGradient id="g-hook" x1="5" y1="0" x2="19.5" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#E8A3B3"/><stop offset=".5" stop-color="#F3BE98"/><stop offset="1" stop-color="#F4DC8E"/></linearGradient></defs>
+  <symbol id="i-hook-grad" viewBox="0 0 24 24"><path d="M5 4V10C5 12.8 7.2 15 10 15H19M15.5 18.5L19 15L15.5 11.5" fill="none" stroke="url(#g-hook)" stroke-width="1.5"/></symbol>
+  <symbol id="i-out" viewBox="0 0 24 24"><path d="M4 17H10C13.3 17 16 14.3 16 11V5M19.5 8.5L16 5L12.5 8.5" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M4 7H10C13.3 7 16 9.7 16 13V19M19.5 15.5L16 19L12.5 15.5" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M20 5V9C20 12.3 17.3 15 14 15H5M8.5 18.5L5 15L8.5 11.5" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+</svg>
+
+<header class="topbar wrap" data-reveal="fade">
+  <a class="brand" href="../../" data-cursor="Home"><span>Tetiana Pylypenko</span><span class="brand__bar"></span></a>
+  <a class="btn" href="https://www.linkedin.com/in/kolganenko888/" target="_blank" rel="noopener" data-cursor="Say hi on LinkedIn"><svg class="icon"><use class="icon__base" href="#i-hook"/><use class="icon__grad" href="#i-hook-grad"/></svg>Let's talk</a>
+</header>
+
+<main>
+  <section class="wrap case-hero" data-nav-show>
+    <p class="eyebrow" data-reveal>Dance workout app<span class="dot-sep" style="color:inherit">·</span>Gismart</p>
+    <h1 class="h-xl" data-split>Dancebit: making a dance app feel like dancing</h1>
+    <p class="lead" data-reveal style="--d:200">I joined a profitable app that had no UI kit. I built its design system, redesigned the whole app after users told us it should feel like fun and disco, and came up with Shorts, a TikTok-style feed that won its A/B test.</p>
+    <dl class="meta" data-reveal style="--d:300;margin-bottom:0">
+      <div><dt>Role</dt><dd>Sole mobile designer</dd></div>
+      <div><dt>Team</dt><dd>PM, developers, UX researcher, marketing</dd></div>
+      <div><dt>Timeline</dt><dd>2024 – 2026</dd></div>
+      <div><dt>Platform</dt><dd>iOS</dd></div>
+      <div><dt>Result</dt><dd><a class="tlink result-link" href="#shorts" data-cursor="See Shorts">Shorts won its A/B test<svg class="icon icon--down"><use href="#i-down"/></svg></a></dd></div>
+    </dl>
+  </section>
+
+  <div class="wrap" style="padding-bottom:24px">
+    <div class="case-cover case-cover--db" data-cursor="Key screens">
+      <div class="case-cover__phones">
+        <div class="phone is-full case-cover__phone" style="--d:0"><img src="../../assets/img/dancebit/new-today.jpg?v=3" width="660" height="1428" alt="Today screen after the redesign"></div>
+        <div class="phone is-full case-cover__phone" style="--d:90"><img src="../../assets/img/dancebit/shorts-feed.jpg?v=3" width="660" height="1428" alt="Shorts feed"></div>
+        <div class="phone is-full case-cover__phone" style="--d:180"><img src="../../assets/img/dancebit/music-connected.jpg?v=3" width="660" height="1428" alt="Workout player"></div>
+        <div class="phone is-full case-cover__phone" style="--d:270"><img src="../../assets/img/dancebit/lb-board.jpg?v=3" width="660" height="1428" alt="Leaderboard"></div>
+        <div class="phone is-full case-cover__phone" style="--d:360"><img src="../../assets/img/dancebit/ob-dances.jpg?v=3" width="660" height="1428" alt="Onboarding: choose dance styles"></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="wrap csec" id="context">
+    <div class="csec__label"><span><span class="num">01</span>Context</span><i></i></div>
+    <div class="csec__body">
+      <h2 class="h-l" data-split>A big, profitable app without a UI kit</h2>
+      <p data-reveal>Dancebit is a dance workout app by Gismart. When I joined in June 2024, it was already large and making money, but <span class="hl">it didn't even have a UI kit</span>. I was the only designer on the mobile app, with a lead designer who oversaw design across Gismart products.</p>
+      <div class="cards3">
+        <div class="mcard" data-reveal><b>Sole mobile designer</b><span>Every screen of the iOS app, from new features to the redesign</span></div>
+        <div class="mcard" data-reveal style="--d:100"><b>PM, developers, UX researcher</b><span>The core team I worked with every day</span></div>
+        <div class="mcard" data-reveal style="--d:200"><b>Marketing team</b><span>I regularly helped them with web funnels</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap csec" id="design-system">
+    <div class="csec__label"><span><span class="num">02</span>Design system</span><i></i></div>
+    <div class="csec__body">
+      <h2 class="h-l" data-split>A design system, built by hand while shipping</h2>
+      <p data-reveal>My first task was the design system. We didn't use AI tools for this then, so I built it by hand: <span class="hl">colours, typography and components</span>. The code wasn't ready for it either, so I rolled it out in iterations, alongside new features, and developers moved the app over to it step by step.</p>
+      <div class="works" data-reveal><b>What's inside</b><ul><li>Colours</li><li>Typography</li><li>Components</li><li>Iterative rollout in code</li></ul></div>
+    </div>
+  </section>
+
+  <section class="wrap csec" id="research">
+    <div class="csec__label"><span><span class="num">03</span>Research</span><i></i></div>
+    <div class="csec__body">
+      <h2 class="h-l" data-split>Users said “fun”. The design said otherwise.</h2>
+      <p data-reveal>The old design didn't match the mood of the app. Our UX researcher interviewed <span class="hl">10 users</span>, and I joined as an observer. It was an open question about how the app feels, and people kept naming the same words on their own:</p>
+      <ul class="words" data-reveal><li>fun</li><li>dance</li><li>cool</li><li>disco</li></ul>
+      <p data-reveal>The blue interface looked like none of them. That gave the redesign its brief.</p>
+      <div class="ba" data-reveal>
+        <div class="ba__side ba__side--before"><span>Before</span><div class="ba__phones"><div class="phone is-full"><img src="../../assets/img/dancebit/old-today.jpg?v=2" width="600" height="1300" alt="Old design: home screen with the 28-day challenge" loading="lazy" data-zoom data-cursor="Zoom in"></div><div class="phone is-full"><img src="../../assets/img/dancebit/old-workouts.jpg?v=4" width="660" height="1428" alt="Old design: Workouts screen" loading="lazy" data-zoom data-cursor="Zoom in"></div></div></div>
+        <div class="ba__side ba__side--after"><span>After</span><div class="ba__phones"><div class="phone is-full"><img src="../../assets/img/dancebit/new-today.jpg?v=3" width="660" height="1428" alt="Redesign: Today screen" loading="lazy" data-zoom data-cursor="Zoom in"></div><div class="phone is-full"><img src="../../assets/img/dancebit/new-workouts.jpg?v=3" width="660" height="1428" alt="Redesign: Workouts screen" loading="lazy" data-zoom data-cursor="Zoom in"></div></div></div>
+      </div>
+      <p class="caption" data-reveal>The home and workouts screens, before and after the redesign</p>
+    </div>
+  </section>
+
+  <section class="wrap csec" id="redesign">
+    <div class="csec__label"><span><span class="num">04</span>Redesign</span><i></i></div>
+    <div class="csec__body">
+      <h2 class="h-l" data-split>Everything changed, then we asked users again</h2>
+      <p data-reveal>Under my lead's guidance, I redesigned the whole app: <span class="hl">new typography, colours, shapes and imagery</span>, with a purple-to-pink palette instead of blue. I made the images myself, drawing some and generating others with AI.</p>
+      <div class="stat" data-reveal>
+        <span class="stat__num">5/5</span>
+        <div class="stat__text"><b>called the new design cool</b><p>We ran a second round of interviews with 5 people and showed them the old and the new design side by side. After that, <span class="hl">I rolled the redesign out across the whole app</span>.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap csec" id="shorts">
+    <div class="csec__label"><span><span class="num">05</span>Shorts</span><i></i></div>
+    <div class="csec__body">
+      <h2 class="h-l" data-split>Shorts: from a clip to a full workout in one tap</h2>
+      <p data-reveal>Shorts was my idea. We cut short clips from our video lessons and put them in a TikTok-style feed. <span class="hl">If a clip hooks you, one tap takes you to the full lesson</span>, so you don't have to search the catalogue for a workout. You scroll, something catches you, and you dance.</p>
+    </div>
+  </section>
+
+  <div class="wrap fgrid fgrid--3">
+    <figure data-reveal style="--d:0"><div class="phone is-full zoomable"><img src="../../assets/img/dancebit/shorts-tooltip.jpg?v=3" width="660" height="1428" alt="A tooltip introducing the Shorts tab" loading="lazy" data-zoom data-cursor="Zoom in"></div><figcaption>A tooltip introduces the new tab</figcaption></figure>
+    <figure data-reveal style="--d:80"><div class="phone is-full zoomable"><img src="../../assets/img/dancebit/shorts-feed.jpg?v=3" width="660" height="1428" alt="Shorts feed with a dance clip" loading="lazy" data-zoom data-cursor="Zoom in"></div><figcaption>Short clips from real lessons</figcaption></figure>
+    <figure data-reveal style="--d:160"><div class="phone is-full zoomable"><img src="../../assets/img/dancebit/shorts-go.jpg?v=3" width="660" height="1428" alt="Shorts clip with a Go to workout card" loading="lazy" data-zoom data-cursor="Zoom in"></div><figcaption>After a few seconds, a link to the full workout</figcaption></figure>
+  </div>
+
+  <section class="wrap csec" style="padding-top:24px">
+    <div class="csec__label" aria-hidden="true"></div>
+    <div class="csec__body">
+      <p data-reveal>We A/B tested the app with the Shorts tab against the app without it. <span class="hl">Shorts won</span>, and the feature stayed in the app.</p>
+      <div class="cards3 cards3--two">
+        <div class="mcard" data-reveal><b>People used it</b><span>Users went to the new tab and tapped through the clips.</span></div>
+        <div class="mcard" data-reveal style="--d:100"><b>Workouts got finished</b><span>Workouts started from Shorts had a higher completion rate.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap csec" id="player">
+    <div class="csec__label"><span><span class="num">06</span>Player</span><i></i></div>
+    <div class="csec__body">
+      <h2 class="h-l" data-split>Dance to your own music</h2>
+      <p data-reveal>I fully redesigned the workout player and added a way to <span class="hl">connect your own music: Spotify, Apple Music and YouTube Music</span>, with your playlists. It shipped while I was on the team.</p>
+    </div>
+  </section>
+
+  <div class="wrap fgrid fgrid--2">
+    <figure data-reveal style="--d:0"><div class="phone is-full zoomable"><img src="../../assets/img/dancebit/music-connected.jpg?v=3" width="660" height="1428" alt="Redesigned workout player" loading="lazy" data-zoom data-cursor="Zoom in"></div><figcaption>The redesigned player</figcaption></figure>
+    <figure data-reveal style="--d:80"><div class="phone is-full zoomable"><img src="../../assets/img/dancebit/music-sheet.jpg?v=3" width="660" height="1428" alt="Sound settings with Apple Music, Spotify and YouTube Music" loading="lazy" data-zoom data-cursor="Zoom in"></div><figcaption>Sound settings: connect a music app</figcaption></figure>
+  </div>
+
+  <section class="wrap csec" id="motivation">
+    <div class="csec__label"><span><span class="num">07</span>Motivation</span><i></i></div>
+    <div class="csec__body">
+      <h2 class="h-l" data-split>Reasons to come back tomorrow</h2>
+      <p data-reveal>I designed the motivation features around one habit: dance a little every day. <span class="hl">The daily goal ring closes</span> when you dance your minutes and gives you points. <span class="hl">The day streak</span> grows a flame for every day in a row, and a streak freeze saves it if you miss a day. I made the original animations in Lottie. Here they are rebuilt in code.</p>
+    </div>
+  </section>
+
+  <div class="wrap fgrid fgrid--3 live-grid">
+    <figure data-reveal style="--d:0">
+      <div class="phone is-full live" data-live="goal" aria-label="Daily goal: the ring fills up and closes">
+        <div class="live__screen">
+          <img src="../../assets/img/dancebit/goal-base.jpg?v=1" width="660" height="1428" alt="">
+          <svg viewBox="0 0 390 844" aria-hidden="true">
+            <defs>
+              <linearGradient id="lg-ring" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E15CF0"/><stop offset="1" stop-color="#3172F5"/></linearGradient>
+              <linearGradient id="lg-ring-text" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E15CF0"/><stop offset="1" stop-color="#3172F5"/></linearGradient>
+            </defs>
+            <circle cx="195" cy="296" r="104" fill="none" stroke="#F1F2F8" stroke-width="28"/>
+            <circle class="g-prog" cx="195" cy="296" r="104" fill="none" stroke="url(#lg-ring)" stroke-width="30" stroke-linecap="round" stroke-dasharray="653.45" stroke-dashoffset="653.45" transform="rotate(-90 195 296)"/>
+            <g class="g-count">
+              <text class="g-num" x="195" y="266" text-anchor="middle" fill="url(#lg-ring-text)">0 min</text>
+              <text class="g-sub" x="195" y="290" text-anchor="middle">of your 25 minutes</text>
+              <text class="g-sub" x="195" y="306" text-anchor="middle">daily goal</text>
+              <rect x="135" y="321" width="120" height="30" rx="15" fill="#fff" stroke="url(#lg-ring)" stroke-width="1.2"/>
+              <text class="g-btn" x="195" y="340" text-anchor="middle" fill="url(#lg-ring-text)">ADJUST GOAL</text>
+            </g>
+            <g class="g-closed">
+              <text class="g-done" x="195" y="282" text-anchor="middle" fill="url(#lg-ring-text)">Dance</text>
+              <text class="g-done" x="195" y="312" text-anchor="middle" fill="url(#lg-ring-text)">Ring Closed!</text>
+              <g class="g-points"><rect x="148" y="324" width="94" height="28" rx="14" fill="#F9B21C"/><text class="g-pts" x="195" y="342" text-anchor="middle">+10 POINTS</text></g>
+            </g>
+          </svg>
+        </div>
+      </div>
+      <figcaption>Daily goal: the ring closes and gives you points</figcaption>
+    </figure>
+    <figure data-reveal style="--d:80">
+      <div class="phone is-full live" data-live="streak" aria-label="Day streak: the flame grows every day">
+        <div class="live__screen">
+          <img src="../../assets/img/dancebit/streak-base.jpg?v=1" width="660" height="1428" alt="">
+          <svg viewBox="0 0 390 844" aria-hidden="true">
+            <defs><filter id="f-num" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#C2410C" flood-opacity=".45"/></filter></defs>
+            <g class="s-flame">
+              <image href="../../assets/img/dancebit/flame.png" x="45" y="174" width="300" height="300"/>
+              <text class="s-num" x="195" y="371" text-anchor="middle" filter="url(#f-num)">9</text>
+            </g>
+            <g class="s-check"><circle cx="145" cy="494" r="21" fill="#FBB52B"/><path d="M135.8 494.6l6.4 6.4 11.6-12.8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+          </svg>
+        </div>
+      </div>
+      <figcaption>Day streak: the flame grows every day you dance</figcaption>
+    </figure>
+    <figure data-reveal style="--d:160">
+      <div class="phone is-full live" data-live="freeze" aria-label="Streak freeze: a frozen flame keeps the streak">
+        <div class="live__screen">
+          <img src="../../assets/img/dancebit/freeze-base.jpg?v=1" width="660" height="1428" alt="">
+          <svg viewBox="0 0 390 844" aria-hidden="true">
+            <defs>
+              <mask id="m-ice" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="390" height="844"><image href="../../assets/img/dancebit/blue-flame.png" x="44" y="172" width="300" height="300"/></mask>
+              <linearGradient id="lg-shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+            </defs>
+            <g class="f-float">
+              <image href="../../assets/img/dancebit/blue-flame.png" x="44" y="172" width="300" height="300"/>
+              <g mask="url(#m-ice)"><rect class="f-shine" x="-40" y="150" width="70" height="340" fill="url(#lg-shine)" transform="skewX(-18)"/></g>
+              <text class="s-num" x="195" y="329" text-anchor="middle">55</text>
+            </g>
+            <g class="f-spark" fill="#fff"><path class="sp sp--1" d="M96 214l3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/><path class="sp sp--2" d="M300 250l2.4 7 7 2.4-7 2.4-2.4 7-2.4-7-7-2.4 7-2.4z"/><path class="sp sp--3" d="M286 404l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/><path class="sp sp--4" d="M118 380l1.8 5 5 1.8-5 1.8-1.8 5-1.8-5-5-1.8 5-1.8z"/></g>
+          </svg>
+        </div>
+      </div>
+      <figcaption>Streak freeze: one missed day doesn't reset it</figcaption>
+    </figure>
+  </div>
+
+  <section class="wrap csec" id="leaderboard">
+    <div class="csec__label"><span><span class="num">08</span>Leaderboard</span><i></i></div>
+    <div class="csec__body">
+      <h2 class="h-l" data-split>A leaderboard that pays off</h2>
+      <p data-reveal>Together with the PM, we updated the leaderboard. Before, you could only move up the ranking. Now <span class="hl">the top places win prizes</span>, like a dance program of your choice for free.</p>
+    </div>
+  </section>
+
+  <div class="wrap fgrid fgrid--2">
+    <figure data-reveal style="--d:0"><div class="phone is-full zoomable"><img src="../../assets/img/dancebit/lb-board.jpg?v=3" width="660" height="1428" alt="Leaderboard with weekly and monthly rankings" loading="lazy" data-zoom data-cursor="Zoom in"></div><figcaption>Weekly and monthly rankings</figcaption></figure>
+    <figure data-reveal style="--d:80"><div class="phone is-full zoomable"><img src="../../assets/img/dancebit/lb-pick.jpg?v=3" width="660" height="1428" alt="Reward screen: pick a dance program for free" loading="lazy" data-zoom data-cursor="Zoom in"></div><figcaption>First place picks a program for free</figcaption></figure>
+  </div>
+
+  <section class="wrap csec" id="onboarding">
+    <div class="csec__label"><span><span class="num">09</span>Onboarding</span><i></i></div>
+    <div class="csec__body">
+      <h2 class="h-l" data-split>Onboarding, tested again and again</h2>
+      <p data-reveal>I designed the new onboarding and ran A/B tests on it with the team. Some variants won and some lost, but <span class="hl">the redesigned onboarding won overall</span>, which told us the direction was right. I also helped the marketing team with web funnels. We ran a lot of tests, and the funnels that didn't work showed us where to experiment next.</p>
+    </div>
+  </section>
+
+  <div class="wrap" style="padding-top:8px;padding-bottom:40px">
+    <div class="proto" data-proto data-reveal>
+      <div class="proto__device">
+        <div class="phone is-full proto__phone" data-cursor="Prototype">
+          <div class="proto__screens">
+            <div class="proto__screen is-active" data-script="wait:900;tap:195,726;next"><img src="../../assets/img/dancebit/ob-welcome.jpg?v=3" width="660" height="1428" alt="Onboarding welcome screen"></div>
+            <div class="proto__screen proto__screen--intro" data-script="wait:1700;tap:195,746;next"><img src="../../assets/img/dancebit/ob-intro.jpg?v=4" width="660" height="1428" alt="Intro: let's get to know you and tailor Dancebit to your goals"><i class="ring ring--1"></i><i class="ring ring--2"></i><i class="ring ring--3"></i></div>
+            <div class="proto__screen" data-script="wait:700;sel:0@150,254;on:3;wait:420;sel:1@170,340;wait:420;sel:2@190,676;wait:650;tap:195,746;next">
+              <div class="proto__scroll">
+                <img src="../../assets/img/dancebit/ob-goals-off.jpg?v=3" width="660" height="1428" alt="Onboarding: select your goals">
+                <img class="proto__sel" src="../../assets/img/dancebit/ob-goals-sel.jpg?v=2" alt="" style="clip-path: inset(25.652% 3.462% 65.462% 3.462% round 5.13% / 2.37%)">
+                <img class="proto__sel" src="../../assets/img/dancebit/ob-goals-sel.jpg?v=2" alt="" style="clip-path: inset(35.841% 3.462% 55.273% 3.462% round 5.13% / 2.37%)">
+                <img class="proto__sel" src="../../assets/img/dancebit/ob-goals-sel.jpg?v=2" alt="" style="clip-path: inset(76.600% 3.462% 14.514% 3.462% round 5.13% / 2.37%)">
+                <img class="proto__sel proto__sel--btn" src="../../assets/img/dancebit/ob-goals-sel.jpg?v=2" alt="" style="clip-path: inset(84.597% 4.103% 7.820% 4.103% round 8.21% / 3.79%)">
+              </div>
+            </div>
+            <div class="proto__screen" data-script="wait:700;sel:0@250,355;wait:520;sel:1@250,643;wait:600;tap:195,746;next">
+              <div class="proto__scroll">
+                <img src="../../assets/img/dancebit/ob-dances-off.jpg?v=1" width="660" height="1428" alt="Onboarding: choose dance styles">
+                <img class="proto__sel" src="../../assets/img/dancebit/ob-dances.jpg?v=3" alt="" style="clip-path: inset(34.182% 3.462% 50.059% 3.462% round 6.15% / 2.84%)">
+                <img class="proto__sel" src="../../assets/img/dancebit/ob-dances.jpg?v=3" alt="" style="clip-path: inset(68.306% 3.462% 15.936% 3.462% round 6.15% / 2.84%)">
+              </div>
+            </div>
+            <div class="proto__screen" data-script="wait:800;sel:0@200,403;wait:800;next">
+              <div class="proto__scroll">
+                <img src="../../assets/img/dancebit/ob-level-off.jpg?v=1" width="660" height="1428" alt="Onboarding: choose your dance level">
+                <img class="proto__sel" src="../../assets/img/dancebit/ob-level.jpg?v=3" alt="" style="clip-path: inset(41.528% 3.462% 46.031% 3.462% round 5.64% / 2.61%)">
+              </div>
+            </div>
+            <div class="proto__screen proto__screen--plan" data-script="wait:6600;next"><img src="../../assets/img/dancebit/ob-plan.jpg?v=1" width="660" height="1428" alt="Creating your personalised dance challenge"><div class="plan-blobs" aria-hidden="true"><div class="plan-spin"><i class="pb pb--1"></i><i class="pb pb--2"></i><i class="pb pb--3"></i></div><i class="pb-merged"></i></div></div>
+          </div>
+          <span class="proto__tap" aria-hidden="true"></span>
+        </div>
+      </div>
+      <div class="proto__side">
+      <p class="proto__hint">Plays on its own. Click a step to jump to it.</p>
+      <ol class="proto__steps">
+        <li class="is-active"><button type="button"><b>Welcome</b><span>The promise up front: a dance challenge for your goal</span><span class="proto__bar" aria-hidden="true"><i></i></span></button></li>
+        <li><button type="button"><b>Intro</b><span>Circles pulse out from the logo before the questions start</span><span class="proto__bar" aria-hidden="true"><i></i></span></button></li>
+        <li><button type="button"><b>Goals</b><span>Continue stays disabled until you pick a goal</span><span class="proto__bar" aria-hidden="true"><i></i></span></button></li>
+        <li><button type="button"><b>Dance styles</b><span>Each style with a photo and what it does for you</span><span class="proto__bar" aria-hidden="true"><i></i></span></button></li>
+        <li><button type="button"><b>Level</b><span>One tap picks a level, and it can change later in the profile</span><span class="proto__bar" aria-hidden="true"><i></i></span></button></li>
+        <li><button type="button"><b>Building the plan</b><span>Three soft circles drift and nudge each other, then merge into one shape</span><span class="proto__bar" aria-hidden="true"><i></i></span></button></li>
+      </ol>
+      </div>
+    </div>
+  </div>
+
+  <section class="wrap" style="padding-top:72px;padding-bottom:40px" id="results">
+    <div class="panel" data-reveal="scale">
+      <div class="panel__shine" aria-hidden="true"></div>
+      <div class="csec__label"><span><span class="num">10</span>Results</span><i></i></div>
+      <div class="csec__body" style="position:relative">
+        <h2 class="h-l" data-split>Tested with users at every step</h2>
+        <div class="numbers numbers--4 numbers--tiles">
+          <div><span class="big-num"><span data-count="10">10</span></span><p>users interviewed before the redesign</p></div>
+          <div><span class="big-num">5/5</span><p>called the new design cool</p></div>
+          <div><span class="big-num">Won</span><p>A/B test for the Shorts tab</p></div>
+          <div><span class="big-num">Won</span><p>A/B test for the new onboarding</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap csec" id="takeaway">
+    <div class="csec__label"><span><span class="num">11</span>What I learned</span><i></i></div>
+    <div class="csec__body">
+      <div class="take" data-reveal><span>Takeaway</span><p>The best brief came from users' own words. “Fun” and “disco” set the visual direction better than any moodboard. And the idea that won its test was small: we reused clips we already had and made them one tap away from a full workout.</p></div>
+    </div>
+  </section>
+
+  <section class="next-case">
+    <a class="wrap next-case__in" href="../madmuscles/" data-cursor="View case">
+      <div class="next-case__title" data-reveal>
+        <span class="caption">Next case</span>
+        <span class="h-l">MadMuscles<svg class="icon" aria-hidden="true"><use href="#i-hook"/></svg></span>
+      </div>
+      <div class="next-case__card has-phones" data-reveal style="--d:120">
+        <div class="phone is-full"><img src="../../assets/img/madmuscles/new-program.jpg" alt="" loading="lazy"></div>
+        <div class="phone is-full"><img src="../../assets/img/madmuscles/new-player.jpg" alt="" loading="lazy"></div>
+        <img class="next-case__icon" src="../../assets/img/madmuscles/icon.png" width="480" height="480" alt="" loading="lazy">
+      </div>
+    </a>
+  </section>
+</main>
+
+<footer class="footer" id="contact">
+  <div class="footer__glow" aria-hidden="true"></div>
+  <div class="wrap" style="position:relative">
+    <h2 class="h-xl" data-split>Let's make something people keep coming back to.</h2>
+    <div class="footer__links" data-reveal>
+      <a class="tlink" href="mailto:kolganenkotany@gmail.com" data-copy="kolganenkotany@gmail.com" data-cursor="Copy email">kolganenkotany@gmail.com<svg class="icon icon--out"><use href="#i-out"/></svg></a>
+      <a class="tlink" href="https://www.linkedin.com/in/kolganenko888/" target="_blank" rel="noopener" data-cursor="Open LinkedIn">LinkedIn<svg class="icon icon--out"><use href="#i-out"/></svg></a>
+      <a class="tlink" href="../../assets/cv/Tetiana-Pylypenko-CV.pdf" download data-cursor="Download CV">Download CV<svg class="icon icon--down"><use href="#i-down"/></svg></a>
+    </div>
+    <div class="footer__bottom"><span>© 2026 Tetiana Pylypenko</span><span>Kraków, Poland</span></div>
+  </div>
+</footer>
+
+<nav class="fnav" aria-label="Sections">
+  <div class="fnav__bar">
+  <a class="fnav__page" href="../../about/" data-cursor="About me">About</a>
+  <div class="fnav__inner">
+    <span class="fnav__pill" aria-hidden="true"></span>
+    <a href="../../#work" class="is-default">Work</a>
+    <a href="../../#approach">Approach</a>
+    <a href="#contact" data-target="contact">Contact</a>
+  </div>
+  </div>
+</nav>
+
+<script src="../../assets/js/site.js?v=20261130c" defer></script>
+</body>
+</html>
