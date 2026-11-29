@@ -244,11 +244,19 @@
   /* ---------- everything below is for mouse users only ---------- */
   if (!finePointer) return;
 
-  /* custom cursor: gradient dot + label chip, follows with lerp 0.2 */
+  /* custom cursor: gradient arrow (tip = hotspot) + label chip, follows the mouse exactly */
   var cursor = document.createElement('div');
   cursor.className = 'cursor is-hidden';
   cursor.setAttribute('aria-hidden', 'true');
-  cursor.innerHTML = '<div class="cursor__in"><div class="cursor__dot"></div><div class="cursor__chip">You</div></div>';
+  cursor.innerHTML = '<div class="cursor__in">' +
+    '<svg class="cursor__arrow" width="27" height="27" viewBox="0 0 27 27">' +
+      /* same stops as --grad, which an SVG fill cannot read */
+      '<defs><linearGradient id="cursorGrad" x1="0" y1="0" x2="1" y2="1">' +
+        '<stop offset="0" stop-color="#E8A3B3"/><stop offset=".5" stop-color="#F3BE98"/><stop offset="1" stop-color="#F4DC8E"/>' +
+      '</linearGradient></defs>' +
+      '<path d="M3 3 L23 11.5 L13.75 14.25 L10.75 23.5 Z" fill="url(#cursorGrad)" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>' +
+    '</svg>' +
+    '<div class="cursor__chip">You</div></div>';
   document.body.appendChild(cursor);
   doc.classList.add('has-cursor');
   var chip = $('.cursor__chip', cursor);
