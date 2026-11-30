@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/site.css?v=20261202e">
+<link rel="stylesheet" href="../assets/css/site.css?v=20261202f">
 <script>document.documentElement.className = 'js';</script>
 </head>
 <body>
@@ -98,22 +98,33 @@
   </section>
 
   <section class="wrap" style="padding-bottom:120px" aria-labelledby="words-title">
-    <h2 class="label" id="words-title" style="margin-bottom:40px" data-reveal>Kind words</h2>
-    <div class="quotes">
+    <div class="kw-head">
+      <h2 class="label" id="words-title" data-reveal>Kind words</h2>
+      <div class="cnav" data-for="quotes">
+        <button class="cnav__btn" type="button" data-dir="-1" aria-label="Previous recommendations" data-cursor="Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6 8.5 12l6 6"/></svg></button>
+        <button class="cnav__btn" type="button" data-dir="1" aria-label="Next recommendations" data-cursor="Next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 6 6 6-6 6"/></svg></button>
+      </div>
+    </div>
+    <div class="quotes" id="quotes" tabindex="0" aria-label="Recommendations, scroll sideways for more">
       <figure class="quote" data-reveal style="margin:0">
         <div class="quote__mark" aria-hidden="true"><span>“</span></div>
-        <blockquote class="quote__text" style="margin:0">I had the pleasure of managing Tanya. She is an exceptional product designer who listens to feedback, has a passion for the work, gets things done, and understands the technical aspects of development. Tanya can communicate effectively with developers and has an excellent understanding of the technical challenges they face. … Tanya consistently inspires her colleagues to push boundaries and strive for excellence.</blockquote>
+        <blockquote class="quote__text" style="margin:0">She is an exceptional product designer who listens to feedback, has a passion for the work, gets things done, and understands the technical aspects of development. … Tanya consistently inspires her colleagues to push boundaries and strive for excellence.</blockquote>
         <figcaption class="author"><span class="avatar" aria-hidden="true">AZ</span><span><span class="author__name" style="display:block">Andrii Zhulidin</span><span class="author__role">Design lead, AMO APPS</span></span></figcaption>
       </figure>
       <figure class="quote" data-reveal style="margin:0;--d:100">
         <div class="quote__mark" aria-hidden="true"><span>“</span></div>
-        <blockquote class="quote__text" style="margin:0">Tetiana possesses a remarkable ability to translate complex ideas into visually appealing and intuitive designs. … What sets Tetiana apart is her dedication to understanding our project's unique requirements and her proactive approach to suggesting innovative design solutions. … She welcomes feedback with grace and is always willing to iterate on designs to achieve the best possible outcome. I have never had a more friendly and positive co-worker in my career!</blockquote>
+        <blockquote class="quote__text" style="margin:0">What sets Tetiana apart is her dedication to understanding our project's unique requirements and her proactive approach to suggesting innovative design solutions. … I have never had a more friendly and positive co-worker in my career!</blockquote>
         <figcaption class="author"><span class="avatar" aria-hidden="true">MK</span><span><span class="author__name" style="display:block">Mariam Khojashvili</span><span class="author__role">Front-end developer, Bidsbee</span></span></figcaption>
       </figure>
       <figure class="quote" data-reveal style="margin:0;--d:200">
         <div class="quote__mark" aria-hidden="true"><span>“</span></div>
-        <blockquote class="quote__text" style="margin:0">High UI/UX skills, outstanding technical skills. Impressive soft skills, high productivity. … It was very comfortable, all the tasks were completed before deadline. Tanya's inner project architecture allowed me to orient very quick and easy.</blockquote>
+        <blockquote class="quote__text" style="margin:0">High UI/UX skills, outstanding technical skills. Impressive soft skills, high productivity. … It was very comfortable, all the tasks were completed before deadline.</blockquote>
         <figcaption class="author"><span class="avatar" aria-hidden="true">OP</span><span><span class="author__name" style="display:block">Olena Patrikei</span><span class="author__role">Digital designer, JatApp</span></span></figcaption>
+      </figure>
+      <figure class="quote" data-reveal style="margin:0;--d:300">
+        <div class="quote__mark" aria-hidden="true"><span>“</span></div>
+        <blockquote class="quote__text" style="margin:0">I can confidently say she is a highly skilled and reliable professional. She has a great understanding of product design, pays attention to detail, and consistently delivers high-quality work. … Someone you can always count on.</blockquote>
+        <figcaption class="author"><span class="avatar" aria-hidden="true">VV</span><span><span class="author__name" style="display:block">Vasyl Voitenko</span><span class="author__role">QA automation engineer, AMO APPS</span></span></figcaption>
       </figure>
     </div>
     <a class="source tlink tlink--plain" href="https://www.linkedin.com/in/kolganenko888/details/recommendations/" target="_blank" rel="noopener" data-cursor="Open LinkedIn">From LinkedIn recommendations</a>

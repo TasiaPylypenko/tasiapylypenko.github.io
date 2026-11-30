@@ -1751,3 +1751,7 @@ a.next-case__in:hover .next-case__card--research .notes i:nth-child(even) { tran
    iPhones it also clears the home indicator. */
 .fnav { bottom: 36px; }
 @media (max-width: 720px) { .fnav { bottom: calc(20px + env(safe-area-inset-bottom)); } }
+
+/* Quotes, 2026-12-01: smaller text, it read too large in the narrow cards (was 20px, 18px on phones) */
+.quote__text { font-size: 18px; line-height: 1.55; }
+@media (max-width: 720px) { .quote__text { font-size: 17px; } }
