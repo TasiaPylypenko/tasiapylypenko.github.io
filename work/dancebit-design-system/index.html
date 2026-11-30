@@ -13,8 +13,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Quicksand:wght@600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/css/site.css?v=20261201c">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Quicksand:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/site.css?v=20261201d">
 <script>document.documentElement.className = 'js';</script>
 </head>
 <body>
@@ -37,7 +37,7 @@
 <main>
   <section class="wrap case-hero" data-nav-show>
     <h1 class="h-xl" data-split>Dancebit design system: built while the app kept shipping</h1>
-    <p class="lead" data-reveal style="--d:200">When I joined Dancebit, the app was big and profitable, but its design system was barely there. I built one from the ground up using atomic design, in iterations alongside new features, and named everything in one system that developers could follow, with icons pulled straight from Figma into the code. The result was one visual language, changes that took developers minutes, and a base that made the later full redesign faster.</p>
+    <p class="lead" data-reveal style="--d:200">When I joined Dancebit, the app was big and profitable, and its design hadn’t kept up with that growth. I built one from the ground up using atomic design, in iterations alongside new features, and named everything in one system that developers could follow, with icons pulled straight from Figma into the code. The result was one visual language, changes that took developers minutes, and a base that made the later full redesign faster.</p>
     <ul class="pills case-tags" data-reveal style="--d:250"><li class="pill">Design system</li><li class="pill">Gismart Limited</li></ul>
     <dl class="meta" data-reveal style="--d:300;margin-bottom:0">
       <div><dt>Role</dt><dd>Sole mobile designer</dd></div>
@@ -51,7 +51,7 @@
   <section class="wrap csec" id="context">
     <div class="csec__label"><span>Context</span><i></i></div>
     <div class="csec__body">
-      <h2 class="h-l" data-split>A big app with almost no system</h2>
+      <h2 class="h-l" data-split>Where the system started</h2>
       <p data-reveal>When I joined, there were only a few components, none of them with variants, and a couple of shared styles for buttons and text. Everything else was drawn screen by screen. The code had grown the same way, so the same button could exist in several slightly different versions.</p>
     </div>
   </section>
@@ -70,6 +70,99 @@
     <div class="csec__body">
       <h2 class="h-l" data-split>What the system looked like in the app</h2>
       <figure class="fig" data-reveal>
+        <div class="dskit">
+          <div class="dskit__group dskit__group--wide">
+            <p class="dskit__h">Colour</p>
+            <div class="dskit__grad"><b>Primary gradient</b><span>#945DF0 to #3372F5</span></div>
+            <ul class="dskit__swatches">
+              <li><i style="background:#945DF0"></i><b>Purple</b><span>#945DF0</span></li>
+              <li><i style="background:#3372F5"></i><b>Blue</b><span>#3372F5</span></li>
+              <li><i style="background:#E64565"></i><b>Pink</b><span>#E64565</span></li>
+              <li><i style="background:#FE543F"></i><b>Red</b><span>#FE543F</span></li>
+              <li><i style="background:#FF985F"></i><b>Orange</b><span>#FF985F</span></li>
+              <li><i style="background:#F8B727"></i><b>Yellow</b><span>#F8B727</span></li>
+              <li><i style="background:#AFED04"></i><b>Lime</b><span>#AFED04</span></li>
+              <li><i style="background:#1B1B1F"></i><b>Ink</b><span>#1B1B1F</span></li>
+              <li><i style="background:#898D99"></i><b>Grey</b><span>#898D99</span></li>
+              <li><i style="background:#ECE9F0"></i><b>Background</b><span>#ECE9F0</span></li>
+            </ul>
+          </div>
+
+          <div class="dskit__group">
+            <p class="dskit__h">Type, Poppins</p>
+            <ul class="dskit__type">
+              <li><span class="t-title">Dance Workouts</span><small>Screen title, Bold</small></li>
+              <li><span class="t-section">Programs</span><small>Section, SemiBold</small></li>
+              <li><span class="t-label">Intermediate</span><small>Label, SemiBold</small></li>
+              <li><span class="t-body">You have some experience and know the basics</span><small>Body, Regular</small></li>
+              <li><span class="t-caps">3 workouts</span><small>Caps, SemiBold</small></li>
+            </ul>
+          </div>
+
+          <div class="dskit__group">
+            <p class="dskit__h">Buttons</p>
+            <div class="dskit__stack">
+              <span class="k-btn k-btn--primary">Continue</span>
+              <span class="k-btn k-btn--light"><i class="k-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 7.5v9l7-4.5Z"/></svg></i>Start</span>
+              <div class="dskit__row">
+                <span class="k-follow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Follow</span>
+                <span class="k-seg"><span>Week</span><span class="is-on">Month</span></span>
+              </div>
+              <div class="dskit__row">
+                <span class="k-chip">Newbie</span><span class="k-chip">Intermediate</span><span class="k-chip">Advanced</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="dskit__group">
+            <p class="dskit__h">Icons</p>
+            <ul class="dskit__icons">
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8Q13 11 21.2 12Q13 13 12 21.2Q11 13 2.8 12Q11 11 12 2.8Z"/></svg><span>Today</span></li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.6" stroke-dasharray="4.2 3"/><path d="M10 8.6v6.8l5.6-3.4Z"/></svg><span>Workouts</span></li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><path d="M15.12 10.2 6.62 5.29M15.12 13.8V3.99M12 15.6l8.5-4.91M8.88 13.8l8.5 4.91M8.88 10.2v9.81M12 8.4l-8.5 4.91"/></svg><span>Shorts</span></li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.6h10v5.8a5 5 0 0 1-10 0Z"/><path d="M7 5.8H4v1a3.8 3.8 0 0 0 3.6 3.8M17 5.8h3v1a3.8 3.8 0 0 1-3.6 3.8M12 14.4v3M8.2 20.6h7.6v-3.2H8.2Z"/></svg><span>Activity</span></li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.3 13a7.8 7.8 0 1 0 2.2-6.4L4 9"/><path d="M4 4.6V9h4.4M12 8v4.4l2.9 1.9"/></svg><span>History</span></li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19.6s-7.6-4.5-7.6-10A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 7.6 2.6c0 5.5-7.6 10-7.6 10Z"/></svg><span>Favourite</span></li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.6"/><path d="m15.6 15.6 4.6 4.6"/></svg><span>Search</span></li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 4h10.8v16.4L12 16.6l-5.4 3.8Z"/></svg><span>Saved</span></li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8c.7 3.1 2.9 4.9 4.5 7.1 1.3 1.8 2.1 3.5 2.1 5.4 0 3.6-2.9 6-6.6 6s-6.6-2.4-6.6-6c0-2.4 1.1-4.4 2.7-5.9.2 1.6 1 2.8 2.2 3.4-.4-3.8.4-7.2 1.7-10Z"/></svg><span>Calories</span></li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><path d="M12 7.6V12l3 2"/></svg><span>Duration</span></li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4.5Q10.8 10.2 16.5 11Q10.8 11.8 10 17.5Q9.2 11.8 3.5 11Q9.2 10.2 10 4.5Z"/><path d="M17.5 13.6q.4 2.5 2.9 2.9-2.5.4-2.9 2.9-.4-2.5-2.9-2.9 2.5-.4 2.9-2.9Z"/></svg><span>Level</span></li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.6 12h14.8M13.4 6l6 6-6 6"/></svg><span>Next</span></li>
+            </ul>
+          </div>
+
+          <div class="dskit__group">
+            <p class="dskit__h">Tags and selection</p>
+            <div class="dskit__stack">
+              <div class="dskit__row">
+                <span class="k-tag k-tag--dark">Latin</span>
+                <span class="k-tag k-tag--hot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8c.7 3.1 2.9 4.9 4.5 7.1 1.3 1.8 2.1 3.5 2.1 5.4 0 3.6-2.9 6-6.6 6s-6.6-2.4-6.6-6c0-2.4 1.1-4.4 2.7-5.9.2 1.6 1 2.8 2.2 3.4-.4-3.8.4-7.2 1.7-10Z"/></svg>Hot</span>
+                <span class="k-tag k-tag--new">New</span>
+                <span class="k-tag k-tag--level">Top performer level</span>
+              </div>
+              <span class="k-option is-on">Lose weight<i class="k-check"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7.5 12.3 3 3 6-6.3"/></svg></i></span>
+              <span class="k-option">Develop flexibility<i class="k-check"></i></span>
+            </div>
+          </div>
+
+          <div class="dskit__group dskit__group--wide">
+            <p class="dskit__h">Cards</p>
+            <div class="dskit__cards">
+              <div class="k-widgets">
+                <span class="k-widget"><i class="k-ring"></i><span><small>Daily Goal</small><b>5 min</b></span></span>
+                <span class="k-widget"><i class="k-flame"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8c.7 3.1 2.9 4.9 4.5 7.1 1.3 1.8 2.1 3.5 2.1 5.4 0 3.6-2.9 6-6.6 6s-6.6-2.4-6.6-6c0-2.4 1.1-4.4 2.7-5.9.2 1.6 1 2.8 2.2 3.4-.4-3.8.4-7.2 1.7-10Z"/></svg></i><span><small>Streak</small><b>4 days</b></span></span>
+                <span class="k-challenge"><b>28-day dance challenge</b><span class="k-bar"><i></i></span><em>3<small>/28</small></em></span>
+              </div>
+              <span class="k-program"><span class="k-tag k-tag--hot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8c.7 3.1 2.9 4.9 4.5 7.1 1.3 1.8 2.1 3.5 2.1 5.4 0 3.6-2.9 6-6.6 6s-6.6-2.4-6.6-6c0-2.4 1.1-4.4 2.7-5.9.2 1.6 1 2.8 2.2 3.4-.4-3.8.4-7.2 1.7-10Z"/></svg>Hot</span><b>Confidence &amp; Cardio</b><small>3 workouts</small></span>
+              <figure class="k-badges"><img src="../../assets/img/dancebit-ds/level-badges.png" width="568" height="166" alt="Four leaderboard level badges with a gold star, and a grey locked one" loading="lazy"><figcaption>Leaderboard level badges</figcaption></figure>
+            </div>
+          </div>
+        </div>
+        <figcaption>The core of the system, redrawn from the shipped app with sampled colours and without the photos. The original library stayed with the company.</figcaption>
+      </figure>
+      <!-- Previous board, cropped pieces (kept for reference):
+      <figure class="fig" data-reveal>
         <div class="dsboard">
           <figure class="dsboard__item"><img src="../../assets/img/dancebit-ds/widget-goal.png" width="175" height="79" alt="Daily goal widget, from the shipped app" loading="lazy"><figcaption>Daily goal widget</figcaption></figure>
           <figure class="dsboard__item"><img src="../../assets/img/dancebit-ds/widget-streak.png" width="176" height="79" alt="Streak widget, from the shipped app" loading="lazy"><figcaption>Streak widget</figcaption></figure>
@@ -84,6 +177,7 @@
         </div>
         <figcaption>Pieces of the system, cropped from the shipped app. The original library stayed with the company.</figcaption>
       </figure>
+      -->
     </div>
   </section>
 
