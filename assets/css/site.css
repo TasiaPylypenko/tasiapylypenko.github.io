@@ -1755,3 +1755,8 @@ a.next-case__in:hover .next-case__card--research .notes i:nth-child(even) { tran
 /* Quotes, 2026-12-01: smaller text, it read too large in the narrow cards (was 20px, 18px on phones) */
 .quote__text { font-size: 18px; line-height: 1.55; }
 @media (max-width: 720px) { .quote__text { font-size: 17px; } }
+
+/* MadMuscles research, 2026-12-01: four cards (diary study split from usability tests) */
+.cards3--four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 1100px) { .cards3--four { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 720px) { .cards3--four { grid-template-columns: 1fr 1fr; } }
