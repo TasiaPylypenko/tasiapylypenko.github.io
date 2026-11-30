@@ -73,13 +73,14 @@
     revealTargets.forEach(function (el) { el.classList.add('in'); });
   }
 
-  /* ---------- count-up numbers ---------- */
+  /* ---------- count-up numbers (switched off 2026-11-30: numbers show their final value at once) ---------- */
+  var COUNT_UP = false;
   $$('[data-count]').forEach(function (el) {
     var to = parseFloat(el.getAttribute('data-count'));
     var from = parseFloat(el.getAttribute('data-from') || '0');
     var prefix = el.getAttribute('data-prefix') || '';
     var suffix = el.getAttribute('data-suffix') || '';
-    if (reduceMotion || !('IntersectionObserver' in window)) return;
+    if (!COUNT_UP || reduceMotion || !('IntersectionObserver' in window)) return;
     el.textContent = prefix + from + suffix;
     var obs = new IntersectionObserver(function (entries) {
       if (!entries[0].isIntersecting) return;

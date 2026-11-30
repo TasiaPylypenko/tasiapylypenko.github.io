@@ -559,11 +559,15 @@ a.rcard:hover .rcard__more { background-size: 100% 4px; }
 .js [data-reveal].in { opacity: 1; transform: none; }
 .js [data-reveal="fade"] { transform: none; }
 .js [data-reveal="scale"] { transform: translateY(24px) scale(.97); }
+/* agreed 2026-11-30: text and headings show at once; only blocks that hold an image or a mockup still fade in.
+   The first screen of the home page keeps its own entrance animation (it does not use data-reveal). */
+.js [data-reveal]:not(:has(img, video, picture, canvas)) { opacity: 1; transform: none; transition: none; }
 
 /* word-by-word heading reveal */
 .split .word { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .08em; margin-bottom: -.08em; }
 .split .word > span { display: inline-block; transform: translateY(105%); transition: transform 1s var(--ease-out); transition-delay: calc(var(--i, 0) * 45ms); }
 .split.in .word > span { transform: none; }
+.split .word > span { transform: none; transition: none; } /* headings no longer rise word by word */
 .no-js .split .word > span { transform: none; }
 
 /* ---------- ABOUT ---------- */
@@ -703,6 +707,7 @@ a.rcard:hover .rcard__more { background-size: 100% 4px; }
 .csec__label .num { color: var(--accent-text); margin-right: 6px; font-feature-settings: "tnum"; }
 .csec__label i { display: block; width: 32px; height: 3px; border-radius: 2px; background: var(--grad); transform-origin: left; transform: scaleX(0); transition: transform .9s var(--ease-out) .2s; }
 .csec__label.in i, .no-js .csec__label i { transform: scaleX(1); }
+.csec__label i { transform: scaleX(1); transition: none; } /* the label bar is static now */
 .csec__body { display: flex; flex-direction: column; gap: 24px; min-width: 0; }
 .csec__body > p { max-width: 820px; color: var(--muted); }
 .caption { font-size: 15px; color: var(--muted); }
