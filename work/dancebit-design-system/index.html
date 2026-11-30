@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Quicksand:wght@600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/css/site.css?v=20261201e">
+<link rel="stylesheet" href="../../assets/css/site.css?v=20261201f">
 <script>document.documentElement.className = 'js';</script>
 </head>
 <body>
@@ -69,9 +69,31 @@
     <div class="csec__label"><span>Pieces</span><i></i></div>
     <div class="csec__body">
       <h2 class="h-l" data-split>What the system looked like in the app</h2>
+      <figure class="fig kitfig" data-reveal>
+        <div class="kitfig__img"><img src="../../assets/img/dancebit-ds/kit-colour.png" width="1840" height="1161" alt="Colour palette of the Dancebit design system: brand purple and blue, accent pink, red and lime, five neutrals, three gradients and the rules for pressed, disabled and selected states" loading="lazy" data-zoom></div>
+        <figcaption>Ten colours and three gradients, all from the app. Pressed and disabled states follow two rules instead of adding colours.</figcaption>
+      </figure>
+      <figure class="fig kitfig" data-reveal>
+        <div class="kitfig__img"><img src="../../assets/img/dancebit-ds/kit-type.png" width="1840" height="1194" alt="Type scale in Poppins, from Title Large to Caption 3, with sizes and where each style is used" loading="lazy" data-zoom></div>
+        <figcaption>One family, Poppins: three titles, a button label, two body styles and three captions.</figcaption>
+      </figure>
+      <figure class="fig kitfig" data-reveal>
+        <div class="kitfig__img"><img src="../../assets/img/dancebit-ds/kit-atoms.png" width="1840" height="897" alt="Atoms: outline icon set, checkbox, tags and the status mark" loading="lazy" data-zoom></div>
+        <figcaption>Atoms: icons, checkbox, tags and the status mark used on photos.</figcaption>
+      </figure>
+      <figure class="fig kitfig" data-reveal>
+        <div class="kitfig__img"><img src="../../assets/img/dancebit-ds/kit-molecules.png" width="1840" height="1421" alt="Molecules: buttons by type, size and state, chips, onboarding options and the segmented control" loading="lazy" data-zoom></div>
+        <figcaption>Molecules: each control with its states as variant properties.</figcaption>
+      </figure>
+      <figure class="fig kitfig" data-reveal>
+        <div class="kitfig__img"><img src="../../assets/img/dancebit-ds/kit-organisms.jpg" width="1840" height="1187" alt="Organisms: daily goal and streak widgets, challenge card, day tiles, workout cards and a program card" loading="lazy" data-zoom></div>
+        <figcaption>Organisms, assembled from the parts above. Photos come from the shared workout covers; faces are blurred here.</figcaption>
+      </figure>
+      <p class="kit-note">Rebuilt for this case from the shipped app; the original library stayed with the company. Colours were sampled from the screens and type sizes measured from them.</p>
+      <!-- Board drawn in HTML, replaced by the Figma kit (kept for reference):
       <figure class="fig" data-reveal>
         <div class="dskit">
-          <div class="dskit__group dskit__group--wide">
+          <div class="dskit__group dskit__group- -wide">
             <p class="dskit__h">Colour</p>
             <div class="dskit__grad"><b>Primary gradient</b><span>#945DF0 to #3372F5</span></div>
             <ul class="dskit__swatches">
@@ -102,8 +124,8 @@
           <div class="dskit__group">
             <p class="dskit__h">Buttons</p>
             <div class="dskit__stack">
-              <span class="k-btn k-btn--primary">Continue</span>
-              <span class="k-btn k-btn--light"><i class="k-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 7.5v9l7-4.5Z"/></svg></i>Start</span>
+              <span class="k-btn k-btn- -primary">Continue</span>
+              <span class="k-btn k-btn- -light"><i class="k-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 7.5v9l7-4.5Z"/></svg></i>Start</span>
               <div class="dskit__row">
                 <span class="k-follow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Follow</span>
                 <span class="k-seg"><span>Week</span><span class="is-on">Month</span></span>
@@ -136,17 +158,17 @@
             <p class="dskit__h">Tags and selection</p>
             <div class="dskit__stack">
               <div class="dskit__row">
-                <span class="k-tag k-tag--dark">Latin</span>
-                <span class="k-tag k-tag--hot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8c.7 3.1 2.9 4.9 4.5 7.1 1.3 1.8 2.1 3.5 2.1 5.4 0 3.6-2.9 6-6.6 6s-6.6-2.4-6.6-6c0-2.4 1.1-4.4 2.7-5.9.2 1.6 1 2.8 2.2 3.4-.4-3.8.4-7.2 1.7-10Z"/></svg>Hot</span>
-                <span class="k-tag k-tag--new">New</span>
-                <span class="k-tag k-tag--level">Top performer level</span>
+                <span class="k-tag k-tag- -dark">Latin</span>
+                <span class="k-tag k-tag- -hot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8c.7 3.1 2.9 4.9 4.5 7.1 1.3 1.8 2.1 3.5 2.1 5.4 0 3.6-2.9 6-6.6 6s-6.6-2.4-6.6-6c0-2.4 1.1-4.4 2.7-5.9.2 1.6 1 2.8 2.2 3.4-.4-3.8.4-7.2 1.7-10Z"/></svg>Hot</span>
+                <span class="k-tag k-tag- -new">New</span>
+                <span class="k-tag k-tag- -level">Top performer level</span>
               </div>
               <span class="k-option is-on">Lose weight<i class="k-check"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7.5 12.3 3 3 6-6.3"/></svg></i></span>
               <span class="k-option">Develop flexibility<i class="k-check"></i></span>
             </div>
           </div>
 
-          <div class="dskit__group dskit__group--wide">
+          <div class="dskit__group dskit__group- -wide">
             <p class="dskit__h">Cards</p>
             <div class="dskit__cards">
               <div class="k-widgets">
@@ -154,13 +176,14 @@
                 <span class="k-widget"><i class="k-flame"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8c.7 3.1 2.9 4.9 4.5 7.1 1.3 1.8 2.1 3.5 2.1 5.4 0 3.6-2.9 6-6.6 6s-6.6-2.4-6.6-6c0-2.4 1.1-4.4 2.7-5.9.2 1.6 1 2.8 2.2 3.4-.4-3.8.4-7.2 1.7-10Z"/></svg></i><span><small>Streak</small><b>4 days</b></span></span>
                 <span class="k-challenge"><b>28-day dance challenge</b><span class="k-bar"><i></i></span><em>3<small>/28</small></em></span>
               </div>
-              <span class="k-program"><span class="k-tag k-tag--hot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8c.7 3.1 2.9 4.9 4.5 7.1 1.3 1.8 2.1 3.5 2.1 5.4 0 3.6-2.9 6-6.6 6s-6.6-2.4-6.6-6c0-2.4 1.1-4.4 2.7-5.9.2 1.6 1 2.8 2.2 3.4-.4-3.8.4-7.2 1.7-10Z"/></svg>Hot</span><b>Confidence &amp; Cardio</b><small>3 workouts</small></span>
+              <span class="k-program"><span class="k-tag k-tag- -hot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8c.7 3.1 2.9 4.9 4.5 7.1 1.3 1.8 2.1 3.5 2.1 5.4 0 3.6-2.9 6-6.6 6s-6.6-2.4-6.6-6c0-2.4 1.1-4.4 2.7-5.9.2 1.6 1 2.8 2.2 3.4-.4-3.8.4-7.2 1.7-10Z"/></svg>Hot</span><b>Confidence &amp; Cardio</b><small>3 workouts</small></span>
               <figure class="k-badges"><img src="../../assets/img/dancebit-ds/level-badges.png" width="568" height="166" alt="Four leaderboard level badges with a gold star, and a grey locked one" loading="lazy"><figcaption>Leaderboard level badges</figcaption></figure>
             </div>
           </div>
         </div>
         <figcaption>The core of the system, redrawn from the shipped app with sampled colours and without the photos. The original library stayed with the company.</figcaption>
       </figure>
+      -->
       <!-- Previous board, cropped pieces (kept for reference):
       <figure class="fig" data-reveal>
         <div class="dsboard">
