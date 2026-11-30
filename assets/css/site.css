@@ -912,7 +912,10 @@ a.next-case__in:hover .next-case__title .icon { transform: translate(4px, 2px); 
 .numbers--tiles { gap: 16px; }
 .numbers--tiles > div { border-top: 0; padding: 26px 24px 24px; border-radius: 20px; background: rgba(255, 255, 255, .45); gap: 10px; }
 .numbers--tiles p { font-size: 16px; line-height: 1.45; }
+/* tile numbers stay below the section heading (.h-l 40/30px) so they don't fight it for attention */
+.numbers.numbers--tiles .big-num { font-size: 32px; line-height: 1.1; letter-spacing: -0.01em; }
 @media (max-width: 860px) { .numbers--tiles { gap: 12px; } .numbers--tiles > div { padding: 20px; } }
+@media (max-width: 720px) { .numbers.numbers--tiles .big-num { font-size: 26px; } }
 
 /* affinity board photo */
 .board { margin: 0; border-radius: 24px; overflow: hidden; background: #F5F5F5; padding: 20px; }
