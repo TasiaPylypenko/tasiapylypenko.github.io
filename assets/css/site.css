@@ -814,6 +814,9 @@ a.rcard:hover .rcard__more { background-size: 100% 4px; }
 @media (max-width: 720px) { .redesign { grid-template-columns: repeat(2, 1fr); gap: 32px 14px; } }
 
 .next-case { background: var(--surface); padding-top: 120px; padding-bottom: 120px; }
+/* the last case section needs air before the Next case band */
+.csec:has(+ .next-case), .fgrid:has(+ .next-case) { padding-bottom: 120px; }
+@media (max-width: 720px) { .csec:has(+ .next-case), .fgrid:has(+ .next-case) { padding-bottom: 72px; } }
 .next-case__in { display: flex; justify-content: space-between; align-items: center; gap: 40px; }
 .next-case__title { display: flex; flex-direction: column; gap: 10px; }
 .next-case__title .h-l { display: inline-flex; align-items: center; gap: 2px; }
