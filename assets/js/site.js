@@ -541,3 +541,27 @@
     update();
   });
 })();
+
+/* Case pages: the link above the title says where it leads.
+   Came from the home page: "Home" and back to the same spot. Came from Work: "All work", back to the same spot.
+   Opened directly or from elsewhere: "All work", to the Work page. */
+(function () {
+  var link = document.querySelector('[data-back]');
+  if (!link || !document.referrer) return;
+  var ref;
+  try { ref = new URL(document.referrer); } catch (e) { return; }
+  if (ref.origin !== location.origin) return;
+  var clean = function (p) { return p.replace(/index\.html$/, ''); };
+  var home = clean(new URL('../../', location.href).pathname);
+  var work = clean(new URL('../', location.href).pathname);
+  var from = clean(ref.pathname);
+  var label = link.querySelector('.back__label');
+  if (from === home) {
+    label.textContent = 'Home';
+    link.setAttribute('href', '../../');
+    link.setAttribute('data-cursor', 'Home');
+  } else if (from !== work) { return; }
+  link.addEventListener('click', function (e) {
+    if (window.history.length > 1) { e.preventDefault(); window.history.back(); }
+  });
+})();
