@@ -761,6 +761,8 @@ a.rcard:hover .rcard__more { background-size: 100% 4px; }
 .phones { display: flex; gap: 24px; }
 .phones img { cursor: zoom-in; }
 .phones--bot { gap: 32px; }
+/* the scroller clips anything outside it, so give the phone shadows (and the hover lift) room inside, then pull the layout back */
+.phones--bot.scroll-x { padding-top: 12px; padding-bottom: 60px; margin-top: -12px; margin-bottom: -60px; }
 .phones--bot > * { flex: 0 0 auto; width: calc((100% - 64px) / 3.4); }
 .zoomable { transition: transform .7s var(--ease-out); }
 .zoomable:hover { transform: translateY(-6px); }
