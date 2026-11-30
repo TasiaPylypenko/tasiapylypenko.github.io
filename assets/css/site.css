@@ -1710,3 +1710,14 @@ a.next-case__in:hover .next-case__card--research .notes i:nth-child(even) { tran
 .csec__label { color: var(--ink); }
 @media (max-width: 720px) { .label { font-size: 26px; } }
 .kw-head { align-items: center; }
+
+/* Back link, 2026-11-30: a slightly bolder drawn arrow (was a "←" glyph);
+   on hover it stays in place and takes the brand gradient (#g-word, the darker text gradient, in each page sprite). */
+.back__arrow { width: 18px; height: 18px; flex: none; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.back:hover span { transform: none; }
+.back:hover .back__arrow { stroke: url(#g-word); }
+
+/* Job/question quote, 2026-11-30: sits on the page, no white card (old rule above).
+   The findings rows (.irow) keep their original cards. */
+.jtbd { background: none; border-radius: 0; padding: 8px 0; }
+@media (max-width: 720px) { .jtbd { padding: 4px 0; } }
