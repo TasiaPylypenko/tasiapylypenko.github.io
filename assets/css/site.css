@@ -4,6 +4,7 @@
 :root {
   --page: #F4F1EC;
   --surface: #FBFAF7;
+  --panel: #EDE5DB; /* deeper warm block, from the colour system file */
   --placeholder: #E7E2DA;
   --ink: #1E1C1A;
   --muted: #4F4B46;
@@ -1042,10 +1043,10 @@ a.next-case__in:hover .next-case__title .icon { transform: translate(4px, 2px); 
 .bars__row i { height: 12px; border-radius: 6px; background: linear-gradient(90deg, #E59A9F calc(var(--w) * 100%), var(--placeholder) 0); }
 .bars__row b { font-weight: 500; text-align: right; font-feature-settings: "tnum"; }
 
-.works { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; padding: 18px 22px; border-radius: 18px; background: #E6EFE7; }
+.works { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; padding: 18px 22px; border-radius: 18px; background: var(--panel); } /* was a mint green outside the palette */
 .works b { font-weight: 500; }
 .works ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
-.works li { font-size: 14px; padding: 5px 12px; border-radius: 999px; background: #fff; }
+.works li { font-size: 14px; padding: 5px 12px; border-radius: 999px; background: var(--surface); }
 
 /* before → after copy */
 .swap { display: grid; grid-template-columns: minmax(0, 1fr) 40px minmax(0, 1fr); align-items: center; gap: 12px; }
