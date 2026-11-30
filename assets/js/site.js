@@ -518,3 +518,26 @@
     }, { threshold: 0.4 }).observe(el);
   });
 })();
+
+/* Kind words carousel: arrow buttons scroll by one card; hidden when everything fits */
+(function () {
+  var navs = document.querySelectorAll('.cnav[data-for]');
+  Array.prototype.forEach.call(navs, function (nav) {
+    var track = document.getElementById(nav.getAttribute('data-for'));
+    if (!track) return;
+    var prev = nav.querySelector('[data-dir="-1"]'), next = nav.querySelector('[data-dir="1"]');
+    function step() { var card = track.firstElementChild; if (!card) return 0; var gap = parseFloat(getComputedStyle(track).columnGap) || 0; return card.getBoundingClientRect().width + gap; }
+    function update() {
+      var max = track.scrollWidth - track.clientWidth;
+      nav.classList.toggle('is-static', max <= 2);
+      prev.disabled = track.scrollLeft <= 2;
+      next.disabled = track.scrollLeft >= max - 2;
+    }
+    [prev, next].forEach(function (b) {
+      b.addEventListener('click', function () { track.scrollBy({ left: step() * Number(b.getAttribute('data-dir')), behavior: 'smooth' }); });
+    });
+    track.addEventListener('scroll', function () { window.requestAnimationFrame(update); }, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  });
+})();

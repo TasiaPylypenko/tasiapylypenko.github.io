@@ -444,7 +444,19 @@ a.rcard:hover .rcard__more { background-size: 100% 4px; }
 @media (max-width: 720px) { .approach { padding-top: 64px; padding-bottom: 72px; } .steps { margin-top: 36px; } }
 
 /* ---------- kind words ---------- */
-.quotes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; align-items: stretch; }
+.kw-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; margin-bottom: 40px; }
+.cnav { display: flex; gap: 12px; flex: none; }
+.cnav.is-static { display: none; }
+.cnav__btn { display: grid; place-items: center; width: 52px; height: 52px; padding: 0; border-radius: 50%; border: 1px solid var(--border); background: var(--surface); color: var(--ink); cursor: pointer; transition: background-color .3s, border-color .3s, opacity .3s; }
+.cnav__btn svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.cnav__btn:hover:not(:disabled) { border-color: var(--ink); }
+.cnav__btn:disabled { opacity: .35; cursor: default; }
+.quotes { display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 48px) / 3); gap: 24px; align-items: stretch;
+  overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain;
+  margin: -12px calc(-1 * var(--gutter)) -40px; padding: 12px var(--gutter) 40px; scroll-padding-left: var(--gutter); }
+.quotes::-webkit-scrollbar { display: none; }
+.quotes:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; border-radius: 12px; }
+.quote { scroll-snap-align: start; }
 .quote {
   background: var(--surface); border: 1px solid var(--border); border-radius: 28px; padding: 40px;
   display: flex; flex-direction: column; gap: 24px;
@@ -463,11 +475,8 @@ a.rcard:hover .rcard__more { background-size: 100% 4px; }
 .source .icon { width: 18px; height: 18px; transition: transform .4s var(--ease-out); }
 .source:hover { color: var(--ink); }
 .source:hover .icon { transform: translate(2px, -2px); }
-@media (max-width: 1000px) {
-  .quotes { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: min(78vw, 400px); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; margin: 0 calc(-1 * var(--gutter)); padding-left: var(--gutter); padding-right: var(--gutter); scroll-padding-left: var(--gutter); scrollbar-width: none; }
-  .quotes::-webkit-scrollbar { display: none; }
-  .quote { scroll-snap-align: start; }
-}
+@media (max-width: 1000px) { .quotes { grid-auto-columns: calc((100% - 24px) / 2); } }
+@media (max-width: 720px) { .quotes { grid-auto-columns: min(82vw, 400px); } .cnav { display: none; } }
 @media (max-width: 720px) { .quote { padding: 28px; border-radius: 22px; } .source { margin-top: 28px; } }
 
 /* ---------- footer ---------- */
