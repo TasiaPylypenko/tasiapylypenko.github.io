@@ -1132,8 +1132,12 @@ a.next-case__in:hover .next-case__card--research .notes i:nth-child(even) { tran
 
 /* ---------- research cases v2 ---------- */
 /* a visual and its caption belong together; extra air around the pair */
-.fig { margin: 16px 0 8px; display: flex; flex-direction: column; gap: 12px; }
+/* proximity: a figure sits close to the text that introduces it (24px) and further from what follows (48px) */
+.fig { margin: 0 0 24px; display: flex; flex-direction: column; gap: 12px; }
 .fig > figcaption { font-size: 15px; color: var(--muted); }
+/* captions written as their own paragraph hug the picture above them, and the next block starts further away */
+.csec__body > .caption { margin-top: -12px; }
+.csec__body > .caption + * { margin-top: 24px; }
 .csec__body > .subhead { margin-top: 24px; margin-bottom: -8px; }
 
 /* project timeline with a month axis */
