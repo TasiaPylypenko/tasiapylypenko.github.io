@@ -397,6 +397,8 @@ a.ulink, a.tlink, .rcard__note.rcard__more { font-size: 18px; font-weight: 500; 
 .pills { display: flex; flex-wrap: wrap; gap: 8px; }
 .pill { font-size: 15px; line-height: 1.4; padding: 6px 14px; border: 1px solid var(--border); border-radius: 999px; }
 .rcard__note { font-size: 15px; color: var(--muted); }
+/* short summary under the title, the same role as the summary in the Selected work rows */
+.rcard__desc { font-size: 16px; line-height: 1.5; color: var(--muted); max-width: 520px; }
 a.rcard { color: inherit; }
 .rcard__more { align-self: flex-start; display: inline-flex; align-items: center; gap: 2px; color: var(--ink); padding-bottom: 4px; background: var(--grad) 0 100% / 100% 1.5px no-repeat; transition: background-size .35s var(--ease-out); }
 a.rcard:hover .rcard__more { background-size: 100% 4px; }
