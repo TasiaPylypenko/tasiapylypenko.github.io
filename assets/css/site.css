@@ -137,6 +137,12 @@ a.ulink, a.tlink, .rcard__note.rcard__more { font-size: 18px; font-weight: 600; 
 }
 /* no arrow, like the text buttons; the SVG stays in the markup so it can come back from here */
 .btn .icon { display: none; }
+/* on hover, focus or tap the label fades from white into the brand gradient */
+.btn__label {
+  background: var(--grad); -webkit-background-clip: text; background-clip: text;
+  color: var(--on-inverse); transition: color .35s var(--ease-out);
+}
+.btn:hover .btn__label, .btn:focus-visible .btn__label, .btn:active .btn__label { color: transparent; }
 .btn .icon path { stroke: currentColor; }
 .btn:hover { box-shadow: 0 10px 30px -10px rgba(30, 28, 26, .45); }
 /* the hook stays still; on hover, focus or tap it fills with the brand gradient */
