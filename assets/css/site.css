@@ -424,7 +424,8 @@ a.rcard:hover .rcard__more { background-size: 100% 4px; }
 .quote:hover { transform: translateY(-4px); box-shadow: 0 24px 50px -30px rgba(30, 28, 26, .35); }
 .quote__mark { font-family: var(--serif); font-size: 72px; line-height: 1; height: 40px; overflow: visible; }
 .quote__mark span { background: var(--grad-word); -webkit-background-clip: text; background-clip: text; color: transparent; display: inline-block; }
-.quote__text { flex: 1; }
+.quote__text { flex: 1; font-size: 20px; line-height: 1.5; }
+@media (max-width: 720px) { .quote__text { font-size: 18px; } }
 .author { display: flex; gap: 14px; align-items: center; }
 .avatar { width: 48px; height: 48px; border-radius: 50%; background: var(--grad); display: grid; place-items: center; font-size: 15px; flex: none; }
 .author__name { font-weight: 500; line-height: 1.5; }
@@ -502,7 +503,7 @@ a.rcard:hover .rcard__more { background-size: 100% 4px; }
 }
 .fnav__inner a {
   position: relative; z-index: 1; padding: 8px 16px; border-radius: 999px;
-  font-weight: 500; font-size: 16px; line-height: 1.5; color: var(--muted);
+  font-weight: 500; font-size: 16px; line-height: 1.5; color: var(--muted); white-space: nowrap;
   transition: color .35s;
 }
 .fnav__inner a:hover, .fnav__inner a.is-active { color: var(--ink); }
