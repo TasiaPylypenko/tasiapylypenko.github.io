@@ -333,7 +333,7 @@ a.ulink, a.tlink, .rcard__note.rcard__more { font-size: 18px; font-weight: 500; 
   background-size: 0% 100%, 100% 100%; background-repeat: no-repeat;
   -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
   transition: background-size .7s var(--ease-out);
-  padding-bottom: .06em; margin-bottom: -.06em; justify-self: start;
+  padding-bottom: .22em; margin-bottom: -.22em; justify-self: start; /* room for g, y, p: the text is painted by its background, so descenders outside the box were cut */
 }
 .index__desc { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; font-size: 18px; line-height: 1.55; transition: color .3s; }
 /* project domain: one tag style for the Selected work rows and the UX research cards */
@@ -1488,6 +1488,7 @@ a.next-case__in:hover .next-case__card--research .notes i:nth-child(even) { tran
 .history__item .when { font-size: 15px; }
 .diploma { margin-top: 10px; padding: 0 0 4px; border: 0; background: none; font: inherit; font-size: 18px; font-weight: 500; color: var(--ink); cursor: pointer; }
 .history h2 + .history__list + h2 { margin-top: 64px; }
+.history__list--2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 40px; } /* languages, two per row */
 @media (max-width: 860px) { .history { grid-template-columns: 1fr; gap: 56px; } }
 
 /* lightbox */
@@ -1685,3 +1686,27 @@ a.next-case__in:hover .next-case__card--research .notes i:nth-child(even) { tran
 .topbar .brand:hover .brand__bar, .topbar .brand:focus-visible .brand__bar { height: 100%; margin: 0; }
 .index__row:hover .index__cta, a.rcard:hover .rcard__more { background-size: 100% 100%; }
 .footer .tlink:hover, .footer .tlink:focus-visible { color: var(--ink); }
+
+/* ---------- Work page (2026-11-30): intro, then labelled groups ---------- */
+.work-intro { display: flex; flex-direction: column; gap: 24px; padding-top: 64px; padding-bottom: 8px; } /* first line 64px under the top bar, as on About and in the cases */
+.work-intro .lead { font-size: 20px; line-height: 1.55; }
+/* proximity: big space between groups, the label and its note sit right on top of their list */
+.work-group { padding-top: 136px; padding-bottom: 0; }
+.work-group .section-head, .section-head--stack { flex-direction: column; align-items: flex-start; gap: 10px; margin-bottom: 24px; }
+.work-group .section-head .small, .section-head--stack .small { text-align: left; max-width: 560px; }
+.work-group .index { margin-top: 24px !important; }
+@media (max-width: 720px) {
+  .work-intro .lead { font-size: 17px; }
+  .work-group { padding-top: 88px; }
+}
+.work-group .index__soon { display: block; margin-top: 4px; font-size: 14px; color: var(--accent-text); }
+
+/* Section labels, 2026-11-30: the gradient bar under them looked like a link
+   underline. Option D: section titles are a real heading in the sans (serif stays
+   for project names and content headings); side labels in cases are the same sans,
+   dark, no bar. The old bar rule is kept above. */
+.label { font-size: 32px; line-height: 1.2; font-weight: 500; letter-spacing: -.01em; color: var(--ink); }
+.label::after, .csec__label i { display: none; }
+.csec__label { color: var(--ink); }
+@media (max-width: 720px) { .label { font-size: 26px; } }
+.kw-head { align-items: center; }

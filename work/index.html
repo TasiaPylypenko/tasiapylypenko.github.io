@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/site.css?v=20261201p">
+<link rel="stylesheet" href="../assets/css/site.css?v=20261201y">
 <script>document.documentElement.className = 'js';</script>
 </head>
 <body>
@@ -30,15 +30,20 @@
   <symbol id="t-plus" viewBox="0 0 24 24"><path d="M12 6V18M6 12H18" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></symbol>
 </svg>
 
-<header class="topbar wrap" style="padding-top:40px;padding-bottom:40px" data-reveal="fade">
+<header class="topbar wrap" data-reveal="fade">
   <a class="brand" href="../" data-cursor="Home"><span>Tetiana Pylypenko</span><span class="brand__bar"></span></a>
   <div class="topbar__actions"><a class="tnav" href="./" aria-current="page" data-cursor="You're here">Work</a><a class="tnav" href="../about/" data-cursor="About me">About</a><a class="btn" href="https://www.linkedin.com/in/kolganenko888/" target="_blank" rel="noopener" data-cursor="Say hi on LinkedIn"><svg class="icon"><use class="icon__base" href="#i-hook"/><use class="icon__grad" href="#i-hook-grad"/></svg><span class="btn__label">Let's talk</span></a></div>
 </header>
 
 <main>
-  <section class="section" id="work" aria-labelledby="work-title" style="padding-top:24px">
+  <section class="wrap work-intro" aria-labelledby="work-title">
+    <h1 class="h-xl" id="work-title" data-split>Work</h1>
+    <p class="lead" data-reveal style="--d:200">Eight years of product design for mobile and web apps, a test task, and research projects from my postgraduate studies in UX Research.</p>
+  </section>
+
+  <section class="section work-group" style="padding-top:88px" aria-labelledby="product-title">
     <div class="wrap">
-      <h1 class="h-xl" id="work-title" data-split>Work</h1>
+      <h2 class="label" id="product-title" data-reveal>Product design</h2>
       <div class="index" style="margin-top:40px">
         <a class="index__row" href="dancebit/" data-cover="dancebit" data-cursor="View case" data-reveal>
           <h3 class="index__name">Dancebit</h3>
@@ -46,33 +51,46 @@
           <p class="index__year">2024–2026</p>
           <svg class="icon index__arrow" aria-hidden="true"><use href="#i-out"/></svg>
         </a>
-        <a class="index__row" href="dancebit-design-system/" data-cover="dancebit-ds" data-cursor="View case" data-reveal style="--d:30">
+        <!-- Design system row removed 2026-11-30: the system now lives in the Dancebit case
+        <a class="index__row" href="dancebit-design-system/" data-cover="dancebit-ds" data-cursor="View case" data-reveal style="- -d:30">
           <h3 class="index__name">Design system</h3>
           <div class="index__desc"><span class="pill index__tag">Health &amp; fitness</span><p>The Dancebit design system, built from almost nothing while the app kept shipping: atomic components, one naming system, icons pulled straight into code.</p><span class="index__cta" aria-hidden="true">View case</span></div>
           <p class="index__year">2024–2026</p>
           <svg class="icon index__arrow" aria-hidden="true"><use href="#i-out"/></svg>
         </a>
-        <div class="index__row" data-cover="soon-bidsbee" data-cursor="Case coming soon" data-soon data-reveal style="--d:60">
-          <h3 class="index__name">Bidsbee</h3>
-          <div class="index__desc"><span class="pill index__tag">Fintech</span><p>A crypto trading platform, designed and tested with crypto traders</p></div>
-          <p class="index__year">2023–2024 <span class="index__soon">Case coming soon</span></p>
-          <svg class="icon index__arrow" aria-hidden="true"><use href="#i-out"/></svg>
-        </div>
-        <a class="index__row" href="madmuscles/" data-cover="madmuscles" data-cursor="View case" data-reveal style="--d:120">
+        -->
+        <a class="index__row" href="madmuscles/" data-cover="madmuscles" data-cursor="View case" data-reveal style="--d:60">
           <h3 class="index__name">MadMuscles</h3>
           <div class="index__desc"><span class="pill index__tag">Health &amp; fitness</span><p>Two months of research showed users didn’t see what the app gave them. I rebuilt it around personalisation, and 7-day retention went from 4% to 7%.</p><span class="index__cta" aria-hidden="true">View case</span></div>
           <p class="index__year">2021–2023</p>
           <svg class="icon index__arrow" aria-hidden="true"><use href="#i-out"/></svg>
         </a>
-        <a class="index__row" href="fax-app/" data-cover="fax" data-cursor="View case" data-reveal style="--d:180">
+        <a class="index__row" href="fax-app/" data-cover="fax" data-cursor="View case" data-reveal style="--d:90">
           <h3 class="index__name">Fax App</h3>
           <div class="index__desc"><span class="pill index__tag">Utility</span><p>Research showed people needed the form accepted, not just faxed. I designed a form template library no competitor had. 5.0 on the App Store, live for 6 years.</p><span class="index__cta" aria-hidden="true">View case</span></div>
           <p class="index__year">2020–2021</p>
           <svg class="icon index__arrow" aria-hidden="true"><use href="#i-out"/></svg>
         </a>
-        <a class="index__row" href="https://tasiapylypenko.github.io/youthgenom-funnel-redesign/" target="_blank" rel="noopener" data-cover="youthgenom" data-cursor="View case" data-reveal style="--d:200">
+        <div class="index__row" data-cover="soon-bidsbee" data-cursor="Case coming soon" data-soon data-reveal style="--d:120">
+          <h3 class="index__name">Bidsbee</h3>
+          <div class="index__desc"><span class="pill index__tag">Fintech</span><p>A crypto trading platform, designed and tested with crypto traders</p></div>
+          <p class="index__year">2023–2024 <span class="index__soon">Case coming soon</span></p>
+          <svg class="icon index__arrow" aria-hidden="true"><use href="#i-out"/></svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section work-group" aria-labelledby="test-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="label" id="test-title" data-reveal>Test task</h2>
+        <p class="small" data-reveal style="--d:80">A home task for a product designer role, done end to end: analysis, redesign, a spec for developers and a clickable prototype.</p>
+      </div>
+      <div class="index">
+        <a class="index__row" href="https://tasiapylypenko.github.io/youthgenom-funnel-redesign/" target="_blank" rel="noopener" data-cover="youthgenom" data-cursor="View case" data-reveal>
           <h3 class="index__name">YouthGenom</h3>
-          <div class="index__desc"><span class="pill index__tag">Test task</span><p>Quiz funnel redesign with a forecast of +5–7% purchases</p><span class="index__cta" aria-hidden="true">View case</span></div>
+          <div class="index__desc"><span class="pill index__tag">Health</span><p>Quiz funnel redesign with a forecast of +5–7% purchases</p><span class="index__cta" aria-hidden="true">View case</span></div>
           <p class="index__year">2026</p>
           <svg class="icon index__arrow" aria-hidden="true"><use href="#i-out"/></svg>
         </a>
@@ -80,7 +98,7 @@
     </div>
   </section>
 
-  <section class="section" style="padding-top:0;padding-bottom:120px" aria-labelledby="research-title">
+  <section class="section work-group" style="padding-bottom:120px" aria-labelledby="research-title">
     <div class="wrap">
       <div class="section-head">
         <h2 class="label" id="research-title" data-reveal>UX research</h2>
@@ -104,6 +122,7 @@
       </div>
     </div>
   </section>
+
 </main>
 
 <footer class="footer" id="contact">
@@ -122,13 +141,13 @@
   <div class="preview__card">
     <div class="cover cover--mm" data-cover="madmuscles"><div class="phone is-full"><img src="../assets/img/madmuscles/new-program.jpg" alt=""></div><div class="phone is-full"><img src="../assets/img/madmuscles/new-player.jpg" alt=""></div><img class="cover__icon" src="../assets/img/madmuscles/icon.png" width="480" height="480" alt=""></div>
     <div class="cover cover--db" data-cover="dancebit"><div class="phone is-full"><img src="../assets/img/dancebit/shorts-feed.jpg?v=3" alt=""></div><div class="phone is-full"><img src="../assets/img/dancebit/new-today.jpg?v=3" alt=""></div></div>
-    <div class="cover cover--db" data-cover="dancebit-ds"><div class="phone is-full"><img src="../assets/img/dancebit/new-today.jpg" alt=""></div><div class="phone is-full"><img src="../assets/img/dancebit/new-workouts.jpg" alt=""></div></div>
+    <!-- <div class="cover cover- -db" data-cover="dancebit-ds"><div class="phone is-full"><img src="../assets/img/dancebit/new-today.jpg" alt=""></div><div class="phone is-full"><img src="../assets/img/dancebit/new-workouts.jpg" alt=""></div></div> -->
     <div class="cover cover--yg" data-cover="youthgenom"><img src="../assets/img/covers/youthgenom-1.jpg" alt=""><img src="../assets/img/covers/youthgenom-2.jpg" alt=""></div>
     <div class="cover cover--soon" data-cover="soon-bidsbee"><span class="cover__name">Bidsbee</span><span class="cover__note">Case in progress</span></div>
     <div class="cover cover--fax" data-cover="fax"><div class="phone is-full"><img src="../assets/img/fax/choose-template.jpg" alt=""></div><div class="phone is-full"><img src="../assets/img/fax/fill-template.jpg" alt=""></div><img class="cover__icon" src="../assets/img/fax/logo.png" width="308" height="308" alt=""></div>
   </div>
 </div>
 
-<script src="../assets/js/site.js?v=20261201b" defer></script>
+<script src="../assets/js/site.js?v=20261201e" defer></script>
 </body>
 </html>

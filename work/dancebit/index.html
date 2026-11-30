@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Quicksand:wght@600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/css/site.css?v=20261201p">
+<link rel="stylesheet" href="../../assets/css/site.css?v=20261201y">
 <script>document.documentElement.className = 'js';</script>
 </head>
 <body>
@@ -74,11 +74,30 @@
     <div class="csec__label"><span>Design system</span><i></i></div>
     <div class="csec__body">
       <h2 class="h-l" data-split>A design system, built by hand while shipping</h2>
+      <p data-reveal>My first task was the design system. When I joined, there were only a few components, none of them with variants, and a couple of shared styles for buttons and text. Everything else was drawn screen by screen, and the code had grown the same way, so the same button could exist in several slightly different versions.</p>
+      <p data-reveal>Stopping everything to build a system wasn't an option: new features were already in the pipeline, and every part of the system had to make it into code. We didn't use AI tools for this then, so I built it by hand, in iterations, following atomic design: <span class="hl">foundations first, then components with all their variants and states</span>, each one arriving together with a new feature. Developers moved the app over to it screen by screen.</p>
+      <figure class="fig kitfig" data-reveal>
+        <div class="kitfig__img"><img src="../../assets/img/dancebit-ds/kit-organisms.jpg?v=13" width="1840" height="1144" alt="Organisms: daily goal and streak widgets, challenge progress, day tiles, and the challenge card in five states" loading="lazy" data-zoom="../../assets/img/dancebit-ds/kit-organisms-full.jpg?v=13"></div>
+        <figcaption>Bigger pieces built from the system: widgets, day tiles and the challenge card in its states. Photos come from the shared workout covers; faces are blurred here.</figcaption>
+      </figure>
+      <p data-reveal>The app got one consistent visual language. A change that used to mean hunting down every button by hand became <span class="hl">a few minutes of work for developers</span>, and it updated everywhere at once. The system also made the full redesign that came later faster.</p>
+      <a class="ulink" href="../dancebit-design-system/" data-cursor="Read more"><span class="ulink__label">See the whole design system</span><span class="ulink__bar"></span></a>
+    </div>
+  </section>
+  <!-- 2026-11-30: the full design system story (libraries, all kit images, developers,
+       hindsight) lives on ../dancebit-design-system/, a deeper read from this case,
+       not listed as a separate case. -->
+  <!-- Earlier short version of this section, kept for reference (2026-11-30):
+  <section class="wrap csec" id="design-system">
+    <div class="csec__label"><span>Design system</span><i></i></div>
+    <div class="csec__body">
+      <h2 class="h-l" data-split>A design system, built by hand while shipping</h2>
       <p data-reveal>My first task was the design system. We didn't use AI tools for this then, so I built it by hand: <span class="hl">colours, typography and components</span>. The code wasn't ready for it either, so I rolled it out in iterations, alongside new features, and developers moved the app over to it step by step.</p>
       <div class="works" data-reveal><b>What's inside</b><ul><li>Colours</li><li>Typography</li><li>Components</li><li>Iterative rollout in code</li></ul></div>
       <a class="ulink" href="../dancebit-design-system/" data-cursor="View case"><span class="ulink__label">Read the design system case</span><span class="ulink__bar"></span></a>
     </div>
   </section>
+  -->
 
   <section class="wrap csec" id="research">
     <div class="csec__label"><span>Research</span><i></i></div>
@@ -350,6 +369,6 @@
 </nav>
 -->
 
-<script src="../../assets/js/site.js?v=20261201b" defer></script>
+<script src="../../assets/js/site.js?v=20261201e" defer></script>
 </body>
 </html>
