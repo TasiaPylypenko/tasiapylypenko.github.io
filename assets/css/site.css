@@ -315,7 +315,7 @@ a.ulink, a.tlink, .rcard__note.rcard__more { font-size: 18px; font-weight: 500; 
 }
 .index__desc { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; font-size: 18px; line-height: 1.55; transition: color .3s; }
 /* project domain: one tag style for the Selected work rows and the UX research cards */
-.pill.index__tag, .rcard .pill { font-size: 14px; line-height: 1.3; padding: 4px 12px; color: var(--muted); }
+.pill.index__tag, .rcard .pill { font-size: 14px; line-height: 1.3; padding: 5px 13px; color: var(--muted); }
 .index__year { font-size: 15px; line-height: 1.4; text-align: right; white-space: nowrap; transition: color .3s; }
 .index__arrow { display: none; } /* arrows hidden 2026-11-30, the svg stays in the markup */
 /* "View case" sits under the summary on every screen, styled like the other text buttons */
@@ -395,7 +395,7 @@ a.ulink, a.tlink, .rcard__note.rcard__more { font-size: 18px; font-weight: 500; 
 .n1 { background: #F2CCD6; } .n2 { background: #FADEC2; } .n3 { background: #F7EBB8; }
 .rcard__meta { font-size: 15px; color: var(--muted); }
 .pills { display: flex; flex-wrap: wrap; gap: 8px; }
-.pill { font-size: 15px; line-height: 1.4; padding: 6px 14px; border: 1px solid var(--border); border-radius: 999px; }
+.pill { font-size: 15px; line-height: 1.4; padding: 7px 15px; border: 0; border-radius: 999px; background: var(--panel); color: var(--muted); } /* was an outlined pill until 2026-12-01 */
 .rcard__note { font-size: 15px; color: var(--muted); }
 /* short summary under the title, the same role as the summary in the Selected work rows */
 .rcard__desc { font-size: 16px; line-height: 1.5; color: var(--muted); max-width: 520px; }
