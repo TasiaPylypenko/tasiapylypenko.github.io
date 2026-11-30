@@ -109,11 +109,11 @@ ul { list-style: none; margin: 0; padding: 0; }
 .tlink:hover::after, .tlink:focus-visible::after { height: 4px; }
 .tlink--plain::after { right: 0; }
 
-/* every text button looks the same: semibold, one size, gradient underline, no arrow.
+/* every text button looks like the name link (18px, weight 500; 16px on phones): gradient underline, no arrow.
    The arrow SVGs stay in the markup but are hidden, so they can come back from here. */
-a.ulink, a.tlink, .rcard__note.rcard__more { font-size: 18px; font-weight: 600; }
+a.ulink, a.tlink, .rcard__note.rcard__more { font-size: 18px; font-weight: 500; }
 .ulink .icon, .tlink .icon, .rcard__more .icon { display: none; }
-@media (max-width: 720px) { a.ulink, a.tlink, .rcard__note.rcard__more { font-size: 17px; } }
+@media (max-width: 720px) { a.ulink, a.tlink, .rcard__note.rcard__more { font-size: 16px; } }
 
 /* ---------- top bar ---------- */
 .topbar {
@@ -140,7 +140,7 @@ a.ulink, a.tlink, .rcard__note.rcard__more { font-size: 18px; font-weight: 600; 
   display: inline-flex; align-items: center; gap: 10px;
   padding: 12px 22px; border-radius: 999px;
   background: var(--ink); color: var(--on-inverse);
-  font-weight: 600; font-size: 18px; line-height: 1.5;
+  font-weight: 500; font-size: 18px; line-height: 1.5;
   transition: background-color .3s, box-shadow .3s;
   will-change: transform;
 }
