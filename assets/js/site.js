@@ -3,6 +3,12 @@
   'use strict';
 
   var doc = document.documentElement;
+  // Links that open a new tab keep focus when you come back, and the browser then
+  // draws the keyboard focus ring around them. Drop focus right after the click.
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[target="_blank"]');
+    if (a) setTimeout(function () { a.blur(); }, 0);
+  });
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
   var raf = window.requestAnimationFrame.bind(window);
