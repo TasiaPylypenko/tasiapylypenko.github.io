@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dancebit design system — Tetiana Pylypenko</title>
+<meta name="description" content="How I built the Dancebit design system at Gismart Limited from almost nothing, in iterations alongside new features, with one naming system shared with developers.">
+<meta property="og:title" content="Dancebit design system: built while the app kept shipping">
+<meta property="og:description" content="A design system built in iterations alongside new features, shared with developers through one naming system.">
+<meta property="og:type" content="article">
+<meta name="theme-color" content="#F4F1EC">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Quicksand:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/site.css?v=20261201b">
+<script>document.documentElement.className = 'js';</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-hook" viewBox="0 0 24 24"><path d="M5 4V10C5 12.8 7.2 15 10 15H19M15.5 18.5L19 15L15.5 11.5" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <!-- the same hook drawn in the brand gradient, for the Let's talk button -->
+  <defs><linearGradient id="g-hook" x1="5" y1="0" x2="19.5" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#E8A3B3"/><stop offset=".5" stop-color="#F3BE98"/><stop offset="1" stop-color="#F4DC8E"/></linearGradient></defs>
+  <symbol id="i-hook-grad" viewBox="0 0 24 24"><path d="M5 4V10C5 12.8 7.2 15 10 15H19M15.5 18.5L19 15L15.5 11.5" fill="none" stroke="url(#g-hook)" stroke-width="1.5"/></symbol>
+  <symbol id="i-out" viewBox="0 0 24 24"><path d="M4 17H10C13.3 17 16 14.3 16 11V5M19.5 8.5L16 5L12.5 8.5" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M4 7H10C13.3 7 16 9.7 16 13V19M19.5 15.5L16 19L12.5 15.5" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M20 5V9C20 12.3 17.3 15 14 15H5M8.5 18.5L5 15L8.5 11.5" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+</svg>
+
+<header class="topbar wrap" data-reveal="fade">
+  <a class="brand" href="../../" data-cursor="Home"><span>Tetiana Pylypenko</span><span class="brand__bar"></span></a>
+  <div class="topbar__actions"><a class="ulink" href="../../assets/cv/Tetiana-Pylypenko-CV.pdf" download aria-label="Download CV" data-cursor="Download CV"><span class="ulink__label"><span class="topbar__cv-word">Download </span>CV</span><span class="ulink__bar"></span></a><a class="btn" href="https://www.linkedin.com/in/kolganenko888/" target="_blank" rel="noopener" data-cursor="Say hi on LinkedIn"><svg class="icon"><use class="icon__base" href="#i-hook"/><use class="icon__grad" href="#i-hook-grad"/></svg><span class="btn__label">Let's talk</span></a></div>
+</header>
+
+<main>
+  <section class="wrap case-hero" data-nav-show>
+    <h1 class="h-xl" data-split>Dancebit design system: built while the app kept shipping</h1>
+    <p class="lead" data-reveal style="--d:200">When I joined Dancebit, the app was big and profitable, but its design system was barely there. I built one from the ground up using atomic design, in iterations alongside new features, and named everything in one system that developers could follow, with icons pulled straight from Figma into the code. The result was one visual language, changes that took developers minutes, and a base that made the later full redesign faster.</p>
+    <ul class="pills case-tags" data-reveal style="--d:250"><li class="pill">Design system</li><li class="pill">Gismart Limited</li></ul>
+    <dl class="meta" data-reveal style="--d:300;margin-bottom:0">
+      <div><dt>Role</dt><dd>Sole mobile designer</dd></div>
+      <div><dt>Team</dt><dd>Developers, PM</dd></div>
+      <div><dt>Timeline</dt><dd>2024 – 2026</dd></div>
+      <div><dt>Platform</dt><dd>iOS</dd></div>
+      <div><dt>Result</dt><dd><a class="tlink result-link" href="#result" data-cursor="See the results">Changes in minutes, app-wide</a></dd></div>
+    </dl>
+  </section>
+
+  <section class="wrap csec" id="context">
+    <div class="csec__label"><span>Context</span><i></i></div>
+    <div class="csec__body">
+      <h2 class="h-l" data-split>A big app with almost no system</h2>
+      <p data-reveal>When I joined, there were only a few components, none of them with variants, and a couple of shared styles for buttons and text. Everything else was drawn screen by screen. The code had grown the same way, so the same button could exist in several slightly different versions.</p>
+    </div>
+  </section>
+
+  <section class="wrap csec" id="approach">
+    <div class="csec__label"><span>Approach</span><i></i></div>
+    <div class="csec__body">
+      <h2 class="h-l" data-split>Atoms first, shipped with new features</h2>
+      <p data-reveal>Stopping everything to build a system wasn’t an option. New features were already in the pipeline, and every part of the system had to make it into code. So I built it in iterations, following atomic design: <span class="hl">foundations first, then components with all their variants and states</span>, each one arriving together with a new feature. Developers moved the app over to it screen by screen.</p>
+      <p data-reveal>To keep the work manageable, I split it into separate Figma files: one for the UI kit, one for workout covers and one for images such as achievements.</p>
+    </div>
+  </section>
+
+  <section class="wrap csec" id="pieces">
+    <div class="csec__label"><span>Pieces</span><i></i></div>
+    <div class="csec__body">
+      <h2 class="h-l" data-split>What the system looked like in the app</h2>
+      <figure class="fig" data-reveal>
+        <div class="dsboard">
+          <figure class="dsboard__item"><img src="../../assets/img/dancebit-ds/widget-goal.png" width="175" height="79" alt="Daily goal widget, from the shipped app" loading="lazy"><figcaption>Daily goal widget</figcaption></figure>
+          <figure class="dsboard__item"><img src="../../assets/img/dancebit-ds/widget-streak.png" width="176" height="79" alt="Streak widget, from the shipped app" loading="lazy"><figcaption>Streak widget</figcaption></figure>
+          <figure class="dsboard__item"><img src="../../assets/img/dancebit-ds/challenge-progress.png" width="364" height="68" alt="Challenge progress card, from the shipped app" loading="lazy"><figcaption>Challenge progress card</figcaption></figure>
+          <figure class="dsboard__item"><img src="../../assets/img/dancebit-ds/chips.png" width="368" height="52" alt="Level chips, from the shipped app" loading="lazy"><figcaption>Level chips</figcaption></figure>
+          <figure class="dsboard__item"><img src="../../assets/img/dancebit-ds/section-header.png" width="367" height="30" alt="Section header with a link, from the shipped app" loading="lazy"><figcaption>Section header with a link</figcaption></figure>
+          <figure class="dsboard__item"><img src="../../assets/img/dancebit-ds/button-start.png" width="312" height="62" alt="Primary button, from the shipped app" loading="lazy"><figcaption>Primary button</figcaption></figure>
+          <figure class="dsboard__item"><img src="../../assets/img/dancebit-ds/meta-row.png" width="252" height="26" alt="Workout details, from the shipped app" loading="lazy"><figcaption>Workout details</figcaption></figure>
+          <figure class="dsboard__item"><img src="../../assets/img/dancebit-ds/tag-latin.png" width="78" height="32" alt="Dance style tag, from the shipped app" loading="lazy"><figcaption>Dance style tag</figcaption></figure>
+          <figure class="dsboard__item"><img src="../../assets/img/dancebit-ds/badge-hot.png" width="71" height="31" alt="Badge, from the shipped app" loading="lazy"><figcaption>Badge</figcaption></figure>
+          <figure class="dsboard__item"><img src="../../assets/img/dancebit-ds/tab-bar.png" width="396" height="77" alt="Tab bar, from the shipped app" loading="lazy"><figcaption>Tab bar</figcaption></figure>
+        </div>
+        <figcaption>Pieces of the system, cropped from the shipped app. The original library stayed with the company.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="wrap csec" id="developers">
+    <div class="csec__label"><span>Developers</span><i></i></div>
+    <div class="csec__body">
+      <h2 class="h-l" data-split>One naming system, shared with developers</h2>
+      <p data-reveal>I named every component and style in one consistent system. The icon names we agreed on together with the developers, who set up a plugin that <span class="hl">pulled icons straight from Figma into the code</span>. We worked closely every day, so questions got solved in the moment instead of piling up.</p>
+    </div>
+  </section>
+
+  <section class="wrap csec" id="upkeep">
+    <div class="csec__label"><span>Upkeep</span><i></i></div>
+    <div class="csec__body">
+      <h2 class="h-l" data-split>Kept in order as the app grew</h2>
+      <p data-reveal>As the app grew, I added new components when features needed them and kept the library in order. Documentation stayed light, a few pages in Confluence.</p>
+    </div>
+  </section>
+
+  <section class="wrap csec" id="result">
+    <div class="csec__label"><span>Result</span><i></i></div>
+    <div class="csec__body">
+      <h2 class="h-l" data-split>One visual language, changes in minutes</h2>
+      <p data-reveal>The app got one consistent visual language. A change that used to mean hunting down every button by hand became <span class="hl">a few minutes of work for developers</span>, and it updated everywhere at once. The system also made the full redesign that came later faster.</p>
+      <p data-reveal>It’s simply how I work: I’ve built a design system in every product team I’ve been part of.</p>
+    </div>
+  </section>
+
+  <section class="wrap csec" id="hindsight">
+    <div class="csec__label"><span>Hindsight</span><i></i></div>
+    <div class="csec__body">
+      <h2 class="h-l" data-split>Design tokens from the start</h2>
+      <p data-reveal>If I did it again, I’d set up design tokens from the start. There was no time for them then, and they would have made the hand-off to code even smoother.</p>
+    </div>
+  </section>
+
+  <section class="next-case">
+    <a class="wrap next-case__in" href="../madmuscles/" data-cursor="View case">
+      <div class="next-case__title" data-reveal>
+        <span class="caption">Next case</span>
+        <span class="h-l">MadMuscles<svg class="icon" aria-hidden="true"><use href="#i-hook"/></svg></span>
+      </div>
+      <div class="next-case__card has-phones" data-reveal style="--d:120">
+        <div class="phone is-full"><img src="../../assets/img/madmuscles/new-program.jpg" alt="" loading="lazy"></div>
+        <div class="phone is-full"><img src="../../assets/img/madmuscles/new-player.jpg" alt="" loading="lazy"></div>
+        <img class="next-case__icon" src="../../assets/img/madmuscles/icon.png" width="480" height="480" alt="" loading="lazy">
+      </div>
+    </a>
+  </section>
+</main>
+
+<footer class="footer" id="contact">
+  <div class="footer__glow" aria-hidden="true"></div>
+  <div class="wrap" style="position:relative">
+    <h2 class="h-xl" data-split>Let's make something people keep coming back to.</h2>
+    <div class="footer__links" data-reveal>
+      <a class="tlink" href="mailto:kolganenkotany@gmail.com" data-copy="kolganenkotany@gmail.com" data-cursor="Copy email">kolganenkotany@gmail.com<svg class="icon icon--out"><use href="#i-out"/></svg></a>
+      <a class="tlink" href="https://www.linkedin.com/in/kolganenko888/" target="_blank" rel="noopener" data-cursor="Open LinkedIn">LinkedIn<svg class="icon icon--out"><use href="#i-out"/></svg></a>
+      <a class="tlink" href="../../assets/cv/Tetiana-Pylypenko-CV.pdf" download data-cursor="Download CV">Download CV<svg class="icon icon--down"><use href="#i-down"/></svg></a>
+    </div>
+    <div class="footer__bottom"><span>© 2026 Tetiana Pylypenko</span><span>Kraków, Poland</span></div>
+  </div>
+</footer>
+
+<nav class="fnav" aria-label="Sections">
+  <div class="fnav__bar">
+  <a class="fnav__page" href="../../about/" data-cursor="About me">About</a>
+  <div class="fnav__inner">
+    <span class="fnav__pill" aria-hidden="true"></span>
+    <a href="../../#work" class="is-default">Work</a>
+    <a href="../../#kind-words">Kind words</a>
+    <a href="#contact" data-target="contact">Contact</a>
+  </div>
+  </div>
+</nav>
+
+<script src="../../assets/js/site.js?v=20261130e" defer></script>
+</body>
+</html>

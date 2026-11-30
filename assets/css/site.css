@@ -1135,6 +1135,14 @@ a.next-case__in:hover .next-case__card--research .notes i:nth-child(even) { tran
 
 /* ---------- research cases v2 ---------- */
 /* a visual and its caption belong together; extra air around the pair */
+/* design system case: pieces cropped from the shipped app, laid out on a warm panel */
+.dsboard { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 28px 32px; padding: 36px; border-radius: 24px; background: var(--panel); }
+.dsboard__item { margin: 0; display: flex; flex-direction: column; gap: 10px; max-width: 100%; }
+.dsboard__item img { display: block; max-width: 100%; height: auto; border-radius: 12px; }
+.dsboard__item figcaption { font-size: 14px; color: var(--muted); }
+@media (max-width: 720px) { .dsboard { padding: 20px; gap: 20px; } }
+.csec__body > .ulink { align-self: flex-start; }
+
 /* proximity: a figure sits close to the text that introduces it (24px) and further from what follows (48px) */
 .fig { margin: 0 0 24px; display: flex; flex-direction: column; gap: 12px; }
 .fig > figcaption { font-size: 15px; color: var(--muted); }
