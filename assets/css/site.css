@@ -1808,3 +1808,9 @@ a.next-case__in:hover .next-case__card--research .notes i:nth-child(even) { tran
 /* Bidsbee on Work, 2026-12-01: the status sits where the other rows have "View case",
    as plain grey text: no underline, no hover fill, no pill. */
 .index__cta--soon, .index__row:hover .index__cta--soon { background: none; color: #8A847C; }
+
+/* Top bar button, 2026-12-01: the brand gradient with dark text instead of the black pill
+   (the black "Let's talk" pill looked like a common template). Old rules kept above. */
+.btn { background: var(--grad); color: var(--ink); }
+.btn__label, .btn:hover .btn__label, .btn:focus-visible .btn__label, .btn:active .btn__label { background: none; color: var(--ink); }
+.btn:hover, .btn:focus-visible { box-shadow: 0 10px 28px -10px rgba(217, 132, 154, .75); }
