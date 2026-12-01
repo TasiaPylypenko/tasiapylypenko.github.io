@@ -1814,3 +1814,18 @@ a.next-case__in:hover .next-case__card--research .notes i:nth-child(even) { tran
 .btn { background: var(--grad); color: var(--ink); }
 .btn__label, .btn:hover .btn__label, .btn:focus-visible .btn__label, .btn:active .btn__label { background: none; color: var(--ink); }
 .btn:hover, .btn:focus-visible { box-shadow: 0 10px 28px -10px rgba(217, 132, 154, .75); }
+
+/* Hero corner, 2026-12-01: a plain sentence instead of a "city" label. Regular weight,
+   its last line sits on the Download CV baseline (same bottom and 4px padding). */
+.hero__meta > span { font-weight: 400; }
+
+/* Cursor, 2026-12-01: the gradient dot is back (as in commit 3fae030) and it never
+   shows a label; native cursors on text fields etc. are unchanged. */
+.cursor__dot {
+  width: 14px; height: 14px; border-radius: 50%; background: var(--grad); flex: none;
+  box-shadow: 0 0 0 2px #fff, 0 2px 8px rgba(30, 28, 26, .25);
+  margin: -7px 0 0 -7px; transition: transform .35s var(--ease-out);
+}
+.cursor.is-pressed .cursor__dot { transform: scale(.7); }
+.cursor.on-dark .cursor__dot { box-shadow: 0 0 0 2px var(--ink), 0 2px 8px rgba(0, 0, 0, .4); }
+.cursor__chip { display: none; }
