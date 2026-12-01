@@ -1829,3 +1829,7 @@ a.next-case__in:hover .next-case__card--research .notes i:nth-child(even) { tran
 .cursor.is-pressed .cursor__dot { transform: scale(.7); }
 .cursor.on-dark .cursor__dot { box-shadow: 0 0 0 2px var(--ink), 0 2px 8px rgba(0, 0, 0, .4); }
 .cursor__chip { display: none; }
+
+/* Google Play badge, 2026-12-01: same black badge as the App Store one, the logo keeps its colours */
+.store-badge--play .store-badge__small { letter-spacing: .06em; font-size: 9px; }
+.store-badge--play .store-badge__logo { margin-top: 0; }
