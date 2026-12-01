@@ -1804,3 +1804,7 @@ a.next-case__in:hover .next-case__card--research .notes i:nth-child(even) { tran
   .ndc--steps li { padding: 8px 8px 10px; gap: 4px; }
   .next-case__cover { transform: scale(.9); }
 }
+
+/* Bidsbee on Work, 2026-12-01: the status sits where the other rows have "View case",
+   as plain grey text: no underline, no hover fill, no pill. */
+.index__cta--soon, .index__row:hover .index__cta--soon { background: none; color: #8A847C; }
