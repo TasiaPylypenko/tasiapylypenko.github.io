@@ -1833,3 +1833,18 @@ a.next-case__in:hover .next-case__card--research .notes i:nth-child(even) { tran
 /* Google Play badge, 2026-12-01: same black badge as the App Store one, the logo keeps its colours */
 .store-badge--play .store-badge__small { letter-spacing: .06em; font-size: 9px; }
 .store-badge--play .store-badge__logo { margin-top: 0; }
+
+/* About: How I use AI, 2026-12-02 */
+.ai__lead { margin-top: 32px; max-width: 820px; font-size: 20px; line-height: 1.55; color: var(--ink); }
+.ai__list { margin-top: 40px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 48px; }
+.ai__list div { display: flex; flex-direction: column; gap: 6px; }
+.ai__list b { font-weight: 500; line-height: 1.4; }
+.ai__list span { color: var(--muted); line-height: 1.5; }
+@media (max-width: 720px) { .ai__lead { font-size: 17px; margin-top: 24px; } .ai__list { grid-template-columns: 1fr; gap: 24px; margin-top: 28px; } }
+.ai__points { list-style: none; margin: 28px 0 0; padding: 0; max-width: 820px; display: flex; flex-direction: column; gap: 12px; }
+.ai__points li { position: relative; padding-left: 22px; font-size: 18px; line-height: 1.55; color: var(--muted); }
+.ai__points li::before { content: ""; position: absolute; left: 0; top: .62em; width: 8px; height: 8px; border-radius: 50%; background: var(--grad); }
+.ai__points b { font-weight: 500; color: var(--ink); }
+@media (max-width: 720px) { .ai__points { margin-top: 20px; } .ai__points li { font-size: 16px; } }
+.ai__text { margin-top: 32px; max-width: 820px; display: flex; flex-direction: column; gap: 16px; font-size: 20px; line-height: 1.55; color: var(--ink); }
+@media (max-width: 720px) { .ai__text { margin-top: 24px; font-size: 17px; } }
