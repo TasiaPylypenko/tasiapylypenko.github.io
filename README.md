@@ -1,6 +1,6 @@
-# Tetiana Pylypenko — portfolio
+# Tasia Pylypenko — portfolio
 
-Personal site of Tetiana Pylypenko, product designer with a background in UX research.
+Personal site of Tasia Pylypenko, product designer with a background in UX research.
 
 - `index.html` — home: selected work, UX research, approach, kind words
 - `about/` — about, outside work, experience and education
