@@ -14,14 +14,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Quicksand:wght@600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/css/site.css?v=20261202t">
+<link rel="stylesheet" href="../../assets/css/site.css?v=20261202u">
 <script>document.documentElement.className = 'js';</script>
 </head>
 <body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-hook" viewBox="0 0 24 24"><path d="M5 4V10C5 12.8 7.2 15 10 15H19M15.5 18.5L19 15L15.5 11.5" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
-  <!-- the same hook drawn in the brand gradient, for the Let's talk button -->
   <defs><linearGradient id="g-hook" x1="5" y1="0" x2="19.5" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#E8A3B3"/><stop offset=".5" stop-color="#F3BE98"/><stop offset="1" stop-color="#F4DC8E"/></linearGradient><linearGradient id="g-word" x1="5" y1="0" x2="19" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#D9849A"/><stop offset=".5" stop-color="#E89C78"/><stop offset="1" stop-color="#D4A94E"/></linearGradient></defs>
   <symbol id="i-hook-grad" viewBox="0 0 24 24"><path d="M5 4V10C5 12.8 7.2 15 10 15H19M15.5 18.5L19 15L15.5 11.5" fill="none" stroke="url(#g-hook)" stroke-width="1.5"/></symbol>
   <symbol id="i-out" viewBox="0 0 24 24"><path d="M4 17H10C13.3 17 16 14.3 16 11V5M19.5 8.5L16 5L12.5 8.5" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
@@ -80,30 +79,10 @@
       <h2 class="h-l" data-split>A design system, built by hand while shipping</h2>
       <p data-reveal>My first task was the design system. When I joined, there were only a few components, none of them with variants, and a couple of shared styles for buttons and text. Everything else was drawn screen by screen, and the code had grown the same way, so the same button could exist in several slightly different versions.</p>
       <p data-reveal>Stopping everything to build a system wasn't an option: new features were already in the pipeline, and every part of the system had to make it into code. We didn't use AI tools for this then, so I built it by hand, in iterations, following atomic design: <span class="hl">foundations first, then components with all their variants and states</span>, each one arriving together with a new feature. Developers moved the app over to it screen by screen.</p>
-      <!-- 2026-12-01: picture removed, it repeated the design system page behind the link below
-      <figure class="fig kitfig" data-reveal>
-        <div class="kitfig__img"><img src="../../assets/img/dancebit-ds/kit-organisms.jpg?v=13" width="1840" height="1144" alt="Organisms: daily goal and streak widgets, challenge progress, day tiles, and the challenge card in five states" loading="lazy" data-zoom="../../assets/img/dancebit-ds/kit-organisms-full.jpg?v=13"></div>
-        <figcaption>Bigger pieces built from the system: widgets, day tiles and the challenge card in its states. Photos come from the shared workout covers; faces are blurred here.</figcaption>
-      </figure>
-      -->
       <p data-reveal>The app got one consistent visual language. A change that used to mean hunting down every button by hand became <span class="hl">a few minutes of work for developers</span>, and it updated everywhere at once. The system also made the full redesign that came later faster.</p>
       <a class="ulink" href="../dancebit-design-system/" data-cursor="Read more"><span class="ulink__label">Explore parts of the design system</span><span class="ulink__bar"></span></a>
     </div>
   </section>
-  <!-- 2026-11-30: the full design system story (libraries, all kit images, developers,
-       hindsight) lives on ../dancebit-design-system/, a deeper read from this case,
-       not listed as a separate case. -->
-  <!-- Earlier short version of this section, kept for reference (2026-11-30):
-  <section class="wrap csec" id="design-system">
-    <div class="csec__label"><span>Design system</span><i></i></div>
-    <div class="csec__body">
-      <h2 class="h-l" data-split>A design system, built by hand while shipping</h2>
-      <p data-reveal>My first task was the design system. We didn't use AI tools for this then, so I built it by hand: <span class="hl">colours, typography and components</span>. The code wasn't ready for it either, so I rolled it out in iterations, alongside new features, and developers moved the app over to it step by step.</p>
-      <div class="works" data-reveal><b>What's inside</b><ul><li>Colours</li><li>Typography</li><li>Components</li><li>Iterative rollout in code</li></ul></div>
-      <a class="ulink" href="../dancebit-design-system/" data-cursor="View case"><span class="ulink__label">Read the design system case</span><span class="ulink__bar"></span></a>
-    </div>
-  </section>
-  -->
 
   <section class="wrap csec" id="research">
     <div class="csec__label"><span>Research</span><i></i></div>
@@ -361,20 +340,6 @@
   </div>
 </footer>
 
-<!-- floating nav removed from this page 2026-11-30, it stays on the home page only
-<nav class="fnav" aria-label="Sections">
-  <div class="fnav__bar">
-  <a class="fnav__page" href="../../about/" data-cursor="About me">About</a>
-  <div class="fnav__inner">
-    <span class="fnav__pill" aria-hidden="true"></span>
-    <a href="../../#work" class="is-default">Work</a>
-    <a href="../../#kind-words">Kind words</a>
-    <a href="#contact" data-target="contact">Contact</a>
-  </div>
-  </div>
-</nav>
--->
-
-<script src="../../assets/js/site.js?v=20261202c" defer></script>
+<script src="../../assets/js/site.js?v=20261202d" defer></script>
 </body>
 </html>

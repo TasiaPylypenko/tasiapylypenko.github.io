@@ -14,14 +14,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/img/home/hero-photo.png?v=2">
-<link rel="stylesheet" href="assets/css/site.css?v=20261202t">
+<link rel="stylesheet" href="assets/css/site.css?v=20261202u">
 <script>document.documentElement.className = 'js';</script>
 </head>
 <body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-hook" viewBox="0 0 24 24"><path d="M5 4V10C5 12.8 7.2 15 10 15H19M15.5 18.5L19 15L15.5 11.5" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
-  <!-- the same hook drawn in the brand gradient, for the Let's talk button -->
   <defs><linearGradient id="g-hook" x1="5" y1="0" x2="19.5" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#E8A3B3"/><stop offset=".5" stop-color="#F3BE98"/><stop offset="1" stop-color="#F4DC8E"/></linearGradient></defs>
   <symbol id="i-hook-grad" viewBox="0 0 24 24"><path d="M5 4V10C5 12.8 7.2 15 10 15H19M15.5 18.5L19 15L15.5 11.5" fill="none" stroke="url(#g-hook)" stroke-width="1.5"/></symbol>
   <symbol id="i-out" viewBox="0 0 24 24"><path d="M4 17H10C13.3 17 16 14.3 16 11V5M19.5 8.5L16 5L12.5 8.5" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
@@ -34,7 +33,6 @@
 <header class="hero" id="top" data-nav-show>
   <div class="topbar wrap">
     <a class="brand" href="./" data-cursor="You're here"><span>Tetiana Pylypenko</span><span class="brand__bar"></span></a>
-    <!-- no top bar "Download CV" on the home page: the hero already has it under the intro -->
     <div class="topbar__actions"><a class="tnav" href="work/" data-cursor="All work">Work</a><a class="tnav" href="about/" data-cursor="About me">About</a><a class="btn" href="https://www.linkedin.com/in/kolganenko888/" target="_blank" rel="noopener" data-cursor="Say hi on LinkedIn"><svg class="icon"><use class="icon__base" href="#i-hook"/><use class="icon__grad" href="#i-hook-grad"/></svg><span class="btn__label">Get in touch</span></a></div>
   </div>
 
@@ -49,12 +47,10 @@
       <div class="hero__intro">
         <p>8 years designing and scaling mobile and web products across health &amp; fitness, fintech and edtech. Own the full cycle end-to-end — from user research and hypotheses to design systems, A&#8288;/&#8288;B tests and retention.</p>
         <div class="hero__links">
-          <!-- was "See my work" (href="#work"), swapped for the CV on 2026-11-30 -->
           <a class="ulink" href="assets/cv/Tetiana-Pylypenko-CV.pdf" download data-cursor="Download CV"><span class="ulink__label">Download CV</span><span class="ulink__bar"></span></a>
         </div>
       </div>
       <div class="hero__meta">
-        <!-- was "Kraków, Poland" until 2026-12-01 -->
         <span>Based in Kraków,<br> open to remote and relocation.</span>
       </div>
     </div>
@@ -91,14 +87,6 @@
           <p class="index__year">2024–2026</p>
           <svg class="icon index__arrow" aria-hidden="true"><use href="#i-out"/></svg>
         </a>
-        <!-- Design system row removed 2026-11-30: the system now lives in the Dancebit case
-        <a class="index__row" href="work/dancebit-design-system/" data-cover="dancebit-ds" data-cursor="View case" data-reveal style="- -d:30">
-          <h3 class="index__name">Design system</h3>
-          <div class="index__desc"><span class="pill index__tag">Health &amp; fitness</span><p>The Dancebit design system, built from almost nothing while the app kept shipping: atomic components, one naming system, icons pulled straight into code.</p><span class="index__cta" aria-hidden="true">View case</span></div>
-          <p class="index__year">2024–2026</p>
-          <svg class="icon index__arrow" aria-hidden="true"><use href="#i-out"/></svg>
-        </a>
-        -->
         <a class="index__row" href="work/madmuscles/" data-cover="madmuscles" data-cursor="View case" data-reveal style="--d:120">
           <h3 class="index__name">MadMuscles</h3>
           <div class="index__desc"><span class="pill index__tag">Health &amp; fitness</span><p>Two months of research showed users didn’t see what the app gave them. I rebuilt it around personalisation, and 7-day retention went from 4% to 7%.</p><span class="index__cta" aria-hidden="true">View case</span></div>
@@ -112,9 +100,6 @@
           <svg class="icon index__arrow" aria-hidden="true"><use href="#i-out"/></svg>
         </a>
       </div>
-      <!-- View all work moved into the section head 2026-11-30
-      <a class="tlink index__all" href="work/" data-cursor="All work" data-reveal>View all work</a>
-      -->
     </div>
   </section>
 
@@ -143,7 +128,6 @@
     </div>
   </section>
 
-  <!-- hidden 2026-11-30 after a designer friend's feedback: it repeated the hero ticker and pulled attention from Kind words -->
   <section class="approach" id="approach" aria-label="How I work" hidden>
     <div class="wrap">
       <h2 class="h-xl" data-split>Every decision starts with people and ends with a metric.</h2>
@@ -158,10 +142,6 @@
 
   <section class="section" id="kind-words" style="padding-bottom:120px" aria-labelledby="words-title">
     <div class="wrap">
-      <!-- Before 2026-11-30 (small label over a serif heading):
-      <p class="label" style="margin-bottom:24px" data-reveal>Kind words</p>
-      <h2 class="h-l" id="words-title" data-split>What teammates say</h2>
-      -->
       <div class="kw-head">
         <h2 class="label" id="words-title" data-reveal>Kind words</h2>
         <div class="cnav" data-for="quotes">
@@ -215,7 +195,6 @@
 
 <nav class="fnav" aria-label="Sections">
   <div class="fnav__bar">
-  <!-- About moved to the top bar 2026-11-30: <a class="fnav__page" href="about/">About</a> -->
   <div class="fnav__inner">
     <span class="fnav__pill" aria-hidden="true"></span>
     <a href="#work" data-target="work" class="is-default">Selected work</a>
@@ -229,12 +208,11 @@
   <div class="preview__card">
     <div class="cover cover--mm" data-cover="madmuscles"><div class="phone is-full"><img src="assets/img/madmuscles/new-program.jpg" alt=""></div><div class="phone is-full"><img src="assets/img/madmuscles/new-player.jpg" alt=""></div><img class="cover__icon" src="assets/img/madmuscles/icon.png" width="480" height="480" alt=""></div>
     <div class="cover cover--db" data-cover="dancebit"><div class="phone is-full"><img src="assets/img/dancebit/shorts-feed.jpg?v=3" alt=""></div><div class="phone is-full"><img src="assets/img/dancebit/new-today.jpg?v=3" alt=""></div><img class="cover__icon" src="assets/img/dancebit/icon.png" width="480" height="480" alt=""></div>
-    <!-- <div class="cover cover- -db" data-cover="dancebit-ds"><div class="phone is-full"><img src="assets/img/dancebit/new-today.jpg" alt=""></div><div class="phone is-full"><img src="assets/img/dancebit/new-workouts.jpg" alt=""></div></div> -->
     <div class="cover cover--soon" data-cover="soon-bidsbee"><span class="cover__name">Bidsbee</span><span class="cover__note">Case in progress</span></div>
     <div class="cover cover--fax" data-cover="fax"><div class="phone is-full"><img src="assets/img/fax/choose-template.jpg" alt=""></div><div class="phone is-full"><img src="assets/img/fax/fill-template.jpg" alt=""></div><img class="cover__icon" src="assets/img/fax/logo.png" width="308" height="308" alt=""></div>
   </div>
 </div>
 
-<script src="assets/js/site.js?v=20261202c" defer></script>
+<script src="assets/js/site.js?v=20261202d" defer></script>
 </body>
 </html>

@@ -1,10 +1,7 @@
-/* Tetiana Pylypenko — portfolio interactions. Plain JS, no dependencies. */
 (function () {
   'use strict';
 
   var doc = document.documentElement;
-  // Links that open a new tab keep focus when you come back, and the browser then
-  // draws the keyboard focus ring around them. Drop focus right after the click.
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[target="_blank"]');
     if (a) setTimeout(function () { a.blur(); }, 0);
@@ -16,12 +13,10 @@
   function $(sel, root) { return (root || document).querySelector(sel); }
   function $$(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
   function lerp(a, b, t) { return a + (b - a) * t; }
-  /* run fn at most once per frame, however many scroll events arrive */
   function perFrame(fn) {
     var queued = false;
     return function () { if (queued) return; queued = true; raf(function () { queued = false; fn(); }); };
   }
-  /* re-measure cached positions when the page height changes (fonts, lazy images) */
   var measurers = [];
   function onMeasure(fn) { measurers.push(fn); fn(); }
   function remeasure() { measurers.forEach(function (fn) { fn(); }); }
@@ -29,9 +24,7 @@
   window.addEventListener('load', remeasure);
   if ('ResizeObserver' in window) new ResizeObserver(perFrame(remeasure)).observe(document.body);
 
-  /* ---------- intro: start the hero animation once fonts are in ---------- */
   function ready() { doc.classList.add('is-ready'); }
-  /* wait for the fonts and the hero photo, so the words never show over an empty spot where the face will be */
   (function () {
     var done = false;
     function go() { if (!done) { done = true; ready(); } }
@@ -43,7 +36,6 @@
     setTimeout(go, 1800);
   })();
 
-  /* ---------- split headings into words for the reveal ---------- */
   $$('[data-split]').forEach(function (el) {
     var i = 0;
     function walk(node) {
@@ -66,7 +58,6 @@
     el.classList.add('split');
   });
 
-  /* ---------- reveal on scroll ---------- */
   var revealTargets = $$('[data-reveal], .split, .step, .csec__label, .hl-group');
   if ('IntersectionObserver' in window && !reduceMotion) {
     var io = new IntersectionObserver(function (entries) {
@@ -79,7 +70,6 @@
     revealTargets.forEach(function (el) { el.classList.add('in'); });
   }
 
-  /* ---------- count-up numbers (switched off 2026-11-30: numbers show their final value at once) ---------- */
   var COUNT_UP = false;
   $$('[data-count]').forEach(function (el) {
     var to = parseFloat(el.getAttribute('data-count'));
@@ -104,7 +94,6 @@
     obs.observe(el);
   });
 
-  /* ---------- ticker: duplicate the group for a seamless loop ---------- */
   $$('.ticker__track').forEach(function (track) {
     var group = $('.ticker__group', track);
     if (!group) return;
@@ -112,7 +101,6 @@
     track.appendChild(copy);
   });
 
-  /* ---------- floating nav ---------- */
   var nav = $('.fnav');
   if (nav) {
     var pill = $('.fnav__pill', nav);
@@ -151,11 +139,9 @@
       var y = window.scrollY;
       var on = y > limit;
       if (on !== navOn) { navOn = on; nav.classList.toggle('is-on', on); }
-      // active section: the last one whose top passed the middle of the screen
       var mid = y + viewH * 0.5;
       var active = defaultActive;
       tops.forEach(function (t, i) { if (t <= mid) active = links[i]; });
-      // at the very bottom, Contact wins
       if (viewH + y >= pageH - 4) {
         var last = links[links.length - 1];
         if (sections[links.length - 1]) active = last;
@@ -170,7 +156,6 @@
     onScroll();
   }
 
-  /* ---------- copy email ---------- */
   var toast = null;
   function showToast(text, host) {
     if (!toast) { toast = document.createElement('div'); toast.className = 'toast'; toast.setAttribute('role', 'status'); document.body.appendChild(toast); }
@@ -181,7 +166,7 @@
   }
   $$('[data-copy]').forEach(function (a) {
     a.addEventListener('click', function (e) {
-      if (!finePointer || !navigator.clipboard) return; // phones: let mailto open the mail app
+      if (!finePointer || !navigator.clipboard) return;
       e.preventDefault();
       navigator.clipboard.writeText(a.getAttribute('data-copy')).then(function () {
         showToast('Email copied');
@@ -190,7 +175,6 @@
     });
   });
 
-  /* ---------- lightbox for screens ---------- */
   var box = null;
   function openBox(src, alt) {
     if (!box) {
@@ -208,7 +192,6 @@
     img.addEventListener('click', function () { openBox(img.getAttribute('data-zoom') || img.currentSrc || img.src, img.alt); });
   });
 
-  /* ---------- scroll-driven showcase: steps on the left, screen on the right ---------- */
   $$('.scrolly').forEach(function (el) {
     var steps = $$('.scrolly__step', el), screens = $$('.scrolly__screen', el), list = $('.scrolly__steps', el);
     var n = steps.length, cur = 0, top = 0, total = 1, lastP = -1;
@@ -240,7 +223,6 @@
     });
   });
 
-  /* ---------- touch: colour photos when they reach the middle of the screen ---------- */
   if (!finePointer && 'IntersectionObserver' in window) {
     var colourIO = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) { e.target.classList.toggle('is-colour', e.isIntersecting); });
@@ -248,24 +230,11 @@
     $$('[data-colour]').forEach(function (el) { colourIO.observe(el); });
   }
 
-  /* ---------- everything below is for mouse users only ---------- */
   if (!finePointer) return;
 
-  /* custom cursor: gradient arrow (tip = hotspot) + label chip, follows the mouse exactly */
   var cursor = document.createElement('div');
   cursor.className = 'cursor is-hidden';
   cursor.setAttribute('aria-hidden', 'true');
-  // 2026-12-01: back to the gradient dot, and no labels (the chip stays in the markup
-  // but is hidden in CSS). The arrow version, for reference:
-  //   cursor.innerHTML = '<div class="cursor__in">' +
-  //     '<svg class="cursor__arrow" width="27" height="27" viewBox="0 0 27 27">' +
-  //       /* same stops as --grad, which an SVG fill cannot read */
-  //       '<defs><linearGradient id="cursorGrad" x1="0" y1="0" x2="1" y2="1">' +
-  //         '<stop offset="0" stop-color="#E8A3B3"/><stop offset=".5" stop-color="#F3BE98"/><stop offset="1" stop-color="#F4DC8E"/>' +
-  //       '</linearGradient></defs>' +
-  //       '<path d="M3 3 L23 11.5 L13.75 14.25 L10.75 23.5 Z" fill="url(#cursorGrad)" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>' +
-  //     '</svg>' +
-  //     '<div class="cursor__chip">You</div></div>';
   cursor.innerHTML = '<div class="cursor__in"><div class="cursor__dot"></div><div class="cursor__chip">You</div></div>';
   document.body.appendChild(cursor);
   doc.classList.add('has-cursor');
@@ -288,7 +257,6 @@
   document.addEventListener('mousedown', function () { cursor.classList.add('is-pressed'); });
   document.addEventListener('mouseup', function () { cursor.classList.remove('is-pressed'); });
 
-  /* hover preview on the work index */
   var preview = $('.preview');
   var rows = $$('.index__row');
   var px = 0, py = 0, prevX = 0, rot = -4, activeRow = null;
@@ -307,26 +275,22 @@
       row.addEventListener('mouseleave', function () { if (activeRow === row) setRow(null); });
     });
   }
-  /* scrolling moves the page under a still cursor without mouse events, so check what is under it now */
   window.addEventListener('scroll', perFrame(function () {
     if (mx < 0) return;
     var el = document.elementFromPoint(mx, my);
     setRow(el && el.closest ? el.closest('.index__row') : null);
   }), { passive: true });
 
-  /* hero parallax + aura that leans toward the cursor */
   var product = $('.hero__word--product');
   var designer = $('.hero__word--designer');
   var photo = $('.hero__photo');
   var aura = $('.hero__aura');
   var heroParallax = product && !reduceMotion && window.innerWidth > 860;
 
-  /* case cover phones float slightly with the cursor */
   var cover = $('.case-cover');
   var coverPhones = cover ? $$('.case-cover__phone', cover) : [];
   var cvx = 0, cvy = 0;
 
-  /* results panel shine follows the cursor */
   var panel = $('.panel');
   var shine = panel ? $('.panel__shine', panel) : null;
 
@@ -336,12 +300,10 @@
     var now = Date.now();
     var y = window.scrollY;
 
-    /* 1. read layout once, before anything is written this frame */
     var cr = coverPhones.length && !reduceMotion ? cover.getBoundingClientRect() : null;
     var pr = shine ? panel.getBoundingClientRect() : null;
 
-    /* 2. write */
-    cx = mx; cy = my; // follow the mouse exactly, no trailing
+    cx = mx; cy = my;
     var ct = 'translate3d(' + cx.toFixed(1) + 'px,' + cy.toFixed(1) + 'px,0)';
     if (ct !== lastCursor) { lastCursor = ct; cursor.style.transform = ct; }
     cursor.classList.toggle('is-plain', label === 'You' && now > flashUntil);
@@ -390,7 +352,6 @@
   raf(tick);
 })();
 
-/* onboarding prototype: each screen runs a short script (wait, tap, select an option, scroll, next) while it is on screen */
 (function () {
   var root = document.querySelector('[data-proto]');
   if (!root) return;
@@ -420,7 +381,6 @@
   }
   var EASE = 'cubic-bezier(.32, .72, 0, 1)', DUR = 500, cleanup = null;
   function place(el, tf, op, filt, z) { el.style.transform = tf; el.style.opacity = op; el.style.filter = filt; el.style.zIndex = z; }
-  /* dir: 'push' (forward), 'pop' (back) or 'fade' (loop to the start) */
   function go(n, dir) {
     n = (n + screens.length) % screens.length;
     if (n === i) return;
@@ -442,7 +402,6 @@
     prev.classList.remove('is-active'); next.classList.add('is-active');
     steps.forEach(function (li, k) { li.classList.toggle('is-active', k === n); });
     i = n; scrollPx = 0;
-    /* its own timer, so a new script never cancels it */
     cleanup = setTimeout(function () {
       screens.forEach(function (s) { if (s !== screens[i]) { s.style.transition = 'none'; s.classList.remove('is-moving'); place(s, '', '', '', ''); s.style.boxShadow = ''; reset(s); } });
       screens[i].style.boxShadow = ''; screens[i].classList.remove('is-moving');
@@ -476,7 +435,6 @@
   } else { visible = true; run(); }
 })();
 
-/* motivation screens: each plays its loop while it is on screen */
 (function () {
   var phones = [].slice.call(document.querySelectorAll('[data-live]'));
   if (!phones.length) return;
@@ -528,7 +486,6 @@
   });
 })();
 
-/* Kind words carousel: arrow buttons scroll by one card; hidden when everything fits */
 (function () {
   var navs = document.querySelectorAll('.cnav[data-for]');
   Array.prototype.forEach.call(navs, function (nav) {
@@ -551,9 +508,6 @@
   });
 })();
 
-/* Case pages: the link above the title says where it leads.
-   Came from the home page: "Home" and back to the same spot. Came from Work: "All work", back to the same spot.
-   Opened directly or from elsewhere: "All work", to the Work page. */
 (function () {
   var link = document.querySelector('[data-back]');
   if (!link || !document.referrer) return;
