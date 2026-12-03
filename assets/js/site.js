@@ -336,9 +336,10 @@
       var ncx = lerp(cvx, tx, 0.08), ncy = lerp(cvy, ty, 0.08);
       if (doc.classList.contains('is-ready') && (Math.abs(ncx - cvx) > 0.0002 || Math.abs(ncy - cvy) > 0.0002)) {
         cvx = ncx; cvy = ncy;
+        var dpr = window.devicePixelRatio || 1;
         coverPhones.forEach(function (p, i) {
           var depth = [14, 22, 30, 22, 14][i] || 18;
-          p.style.translate = (cvx * depth).toFixed(2) + 'px ' + (cvy * depth).toFixed(2) + 'px';
+          p.style.translate = Math.round(cvx * depth * dpr) / dpr + 'px ' + Math.round(cvy * depth * dpr) / dpr + 'px';
         });
       }
     }
