@@ -1662,3 +1662,29 @@ a.next-case__in:hover .next-case__card--research .notes i:nth-child(even) { tran
 @media (max-width: 720px) { .ai__points { margin-top: 20px; } .ai__points li { font-size: 16px; } }
 .ai__text { margin-top: 32px; max-width: 820px; display: flex; flex-direction: column; gap: 16px; font-size: 20px; line-height: 1.55; color: var(--ink); }
 @media (max-width: 720px) { .ai__text { margin-top: 24px; font-size: 17px; } }
+.case-cover--web { background: #F3DCC0; }
+.case-cover--web img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.wshot { margin-top: 0; margin-bottom: 0; padding-top: 24px; padding-bottom: 24px; }
+.wshot__img { display: block; width: 100%; height: auto; border-radius: 24px; cursor: zoom-in; }
+.wshot figcaption { margin-top: 16px; max-width: 760px; font-size: 18px; line-height: 1.5; color: var(--muted); }
+.themes { display: flex; flex-wrap: wrap; gap: 8px; }
+.themes input { position: absolute; opacity: 0; pointer-events: none; }
+.themes label { display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 99px; background: var(--placeholder); color: var(--muted); font-weight: 500; cursor: pointer; transition: background .25s, color .25s; }
+.themes input:checked + label { background: var(--ink); color: var(--on-inverse); }
+.themes input:focus-visible + label { outline: 2px solid var(--ink); outline-offset: 3px; }
+.themes__screen { position: relative; flex: 0 0 100%; margin-top: 12px; border-radius: 24px; overflow: hidden; }
+.themes__screen img { display: block; width: 100%; height: auto; cursor: zoom-in; }
+.themes__dark { position: absolute; inset: 0; opacity: 0; pointer-events: none; transition: opacity .45s var(--ease-out); }
+#theme-dark:checked ~ .themes__screen .themes__dark { opacity: 1; pointer-events: auto; }
+.notebook { margin: 8px 0 0; max-width: 640px; border-radius: 6px; overflow: hidden; transform: rotate(-1.2deg); box-shadow: 0 24px 44px -22px rgba(30, 28, 26, .4); }
+.notebook img { display: block; width: 100%; height: auto; }
+.credit { padding-top: 0; padding-bottom: 24px; text-align: center; }
+.flows { display: flex; flex-direction: column; gap: 20px; padding-top: 24px; padding-bottom: 40px; }
+.flows__row { border-radius: 24px; background: #FFFFFF; overflow: hidden; }
+.flows__row img { display: block; width: 100%; height: auto; cursor: zoom-in; }
+@media (max-width: 720px) {
+  .wshot__img, .themes__screen, .flows__row { border-radius: 16px; }
+  .wshot figcaption { font-size: 16px; }
+  .flows__row { overflow-x: auto; }
+  .flows__row img { width: 980px; max-width: none; }
+}
