@@ -50,8 +50,8 @@
   <div class="wrap" style="padding-bottom:24px">
     <div class="case-cover case-cover--web" data-cursor="Key screens">
       <picture>
-        <source media="(max-width: 480px)" srcset="../../assets/img/bidsbee/cover-m.jpg" width="1072" height="1088">
-        <img src="../../assets/img/bidsbee/cover.jpg" width="2560" height="1440" alt="Bidsbee on a laptop and a phone, next to a handwritten note about a trade">
+        <source media="(max-width: 480px)" srcset="../../assets/img/bidsbee/cover-m.jpg?v=6" width="1072" height="1088">
+        <img src="../../assets/img/bidsbee/cover.jpg?v=6" width="2560" height="1440" alt="Bidsbee on a laptop and a phone, next to a handwritten note about a trade">
       </picture>
     </div>
   </div>
@@ -61,7 +61,6 @@
     <div class="csec__body">
       <h2 class="h-l" data-split>I kept the colours and started over</h2>
       <p data-reveal>When I joined, the idea was already there, and an agency had made the first screens. They weren’t ready to build on. The investor had approved the brand colours, so I kept those and designed everything else again: <span class="hl">the typography, the design system and every screen</span>.</p>
-      <p data-reveal>The final files didn’t survive, so I rebuilt the screens in this case from earlier versions, with the help of AI.</p>
     </div>
   </section>
 
@@ -70,17 +69,34 @@
       <input type="radio" name="theme" id="theme-light" checked><label for="theme-light">Light</label>
       <input type="radio" name="theme" id="theme-dark"><label for="theme-dark">Dark</label>
       <div class="themes__screen">
-        <img src="../../assets/img/bidsbee/main-light.png" width="2880" height="1920" alt="Main page in the light theme: balance on several exchanges, key metrics and assets" loading="lazy" data-zoom data-cursor="Zoom in">
-        <img class="themes__dark" src="../../assets/img/bidsbee/main-dark.png" width="2880" height="1920" alt="The same page in the dark theme" loading="lazy" data-zoom data-cursor="Zoom in">
+        <img src="../../assets/img/bidsbee/main-light.png?v=5" width="2880" height="1920" alt="Main page in the light theme: balance on several exchanges, key metrics and assets" loading="lazy" data-zoom data-cursor="Zoom in">
+        <img class="themes__dark" src="../../assets/img/bidsbee/main-dark.png?v=5" width="2880" height="1920" alt="The same page in the dark theme" loading="lazy" data-zoom data-cursor="Zoom in">
       </div>
     </div>
   </div>
+
+  <section class="wrap csec" id="design-system">
+    <div class="csec__label"><span>Design system</span><i></i></div>
+    <div class="csec__body">
+      <h2 class="h-l" data-split>One system for the web and the app</h2>
+      <p data-reveal>The web platform and the mobile app share <span class="hl">one brand orange, the Ubuntu typeface and a library of components</span> with all their states. The web is light, the app is dark. Green and red only ever mean profit and loss.</p>
+      <p data-reveal>I chose Ubuntu for how readable it is. In trading, one misread digit can cost real money, so the type had to be <span class="hl">easy to read for everyone, including people with dyslexia</span>. One of our teammates has dyslexia, and I tested the type with him.</p>
+      <p data-reveal>What you see here is about a fifth of the project. There was also a landing site and many more platform pages, like futures trading with dozens of fields. <span class="hl">Every element was a component</span>: with that many screens, fixing each one by hand would have been a disaster.</p>
+    </div>
+  </section>
+
+  <figure class="wrap wshot" data-reveal="scale">
+    <picture>
+      <source media="(max-width: 720px)" srcset="../../assets/img/bidsbee/design-system-m.jpg?v=3" width="840" height="5484">
+      <img class="wshot__img" src="../../assets/img/bidsbee/design-system.jpg?v=3" width="2880" height="3088" alt="Design system: colours, Ubuntu type scale, buttons in four states, icons, inputs and diary calendar cells" loading="lazy" data-zoom data-cursor="Zoom in">
+    </picture>
+  </figure>
 
   <section class="wrap csec" id="people">
     <div class="csec__label"><span>People</span><i></i></div>
     <div class="csec__body">
       <h2 class="h-l" data-split>I wasn’t a trader, so I learned from two</h2>
-      <p data-reveal>Trading was a new world for me, with its own words and its own way of thinking. <span class="hl">Two professional traders worked on our team.</span> I asked them about almost everything, and they checked every feature we made. The screens had to make sense to them and to someone who had only just started.</p>
+      <p data-reveal>Trading was a new world for me, with its own words and its own way of thinking. <span class="hl">Two professional traders worked on our team.</span> I asked them about almost everything, and they checked every feature we made. The screens had to make sense to them and to someone who had only just started. Most of all I worked with our CTO, who traded himself.</p>
     </div>
   </section>
 
@@ -90,7 +106,7 @@
       <h2 class="h-l" data-split>They were always writing in a paper notebook</h2>
       <p data-reveal>We noticed that our traders kept writing things down by hand. It turned out they made a note about every trade: <span class="hl">what they did right and what they did wrong</span>.</p>
       <figure class="notebook" data-reveal="scale"><img src="../../assets/img/bidsbee/notebook.jpg" width="1834" height="1104" alt="Handwritten note on dotted paper: BTC long, entered too early, minus 312 dollars" loading="lazy"></figure>
-      <p class="caption" data-reveal>A page like theirs, which I wrote for this case</p>
+      <p class="caption" data-reveal>A recreated example. The traders’ own notebooks stay private.</p>
     </div>
   </section>
 
@@ -99,6 +115,7 @@
     <div class="csec__body">
       <h2 class="h-l" data-split>So the notebook moved next to the trades</h2>
       <p data-reveal>We took that habit and made it a feature. The diary is a calendar of all trades, where <span class="hl">you can see at a glance which days made money and which lost it</span>. The bigger the result, the stronger the colour. Every sum also has a plus or a minus, so nobody has to rely on colour alone.</p>
+      <p data-reveal>The first version was an idea to show in design. In the second, we reworked the UI and UX with the traders’ requests, so it would be <span class="hl">clear, visual and something people actually want to use</span>.</p>
     </div>
   </section>
 
@@ -148,13 +165,13 @@
   </section>
 
   <div class="wrap fgrid fgrid--3">
-    <figure data-reveal><div class="phone is-full zoomable"><img src="../../assets/img/bidsbee/bots-marketplace.jpg?v=8" width="750" height="1624" alt="Marketplace with bots, each with its result" loading="lazy" data-zoom data-cursor="Zoom in"></div><figcaption>Choose a bot</figcaption></figure>
+    <figure data-reveal><div class="phone is-full zoomable"><img src="../../assets/img/bidsbee/bots-marketplace.jpg?v=9" width="750" height="1624" alt="Marketplace with bots, each with its result" loading="lazy" data-zoom data-cursor="Zoom in"></div><figcaption>Choose a bot</figcaption></figure>
     <figure data-reveal style="--d:80"><div class="phone is-full zoomable phone--scroll"><div class="phone__scr"><img src="../../assets/img/bidsbee/bots-page-long.jpg?v=6" width="750" height="3830" alt="Bot page: market, direction, risk, key metrics, how the bot works and what you set" loading="lazy" data-zoom data-cursor="Zoom in"><img class="phone__cta" src="../../assets/img/bidsbee/bots-page-button.png?v=2" width="750" height="236" alt=""></div></div><figcaption>Everything about the bot</figcaption></figure>
     <figure data-reveal style="--d:160"><div class="phone is-full zoomable"><img src="../../assets/img/bidsbee/bots-explain.jpg?v=1" width="750" height="1624" alt="A sheet that explains every number on the bot page in plain words" loading="lazy" data-zoom data-cursor="Zoom in"></div><figcaption>One ? explains every number</figcaption></figure>
   </div>
   <div class="wrap fgrid fgrid--2" style="padding-top:0">
     <figure data-reveal><div class="phone is-full zoomable"><img src="../../assets/img/bidsbee/bots-launch.jpg" width="750" height="1624" alt="Starting a bot: exchange account and deposit" loading="lazy" data-zoom data-cursor="Zoom in"></div><figcaption>Choose a sum and start</figcaption></figure>
-    <figure data-reveal style="--d:80"><div class="phone is-full zoomable"><img src="../../assets/img/bidsbee/bots-mine.jpg?v=8" width="750" height="1624" alt="My bots with their balance and result" loading="lazy" data-zoom data-cursor="Zoom in"></div><figcaption>Follow your bots</figcaption></figure>
+    <figure data-reveal style="--d:80"><div class="phone is-full zoomable"><img src="../../assets/img/bidsbee/bots-mine.jpg?v=9" width="750" height="1624" alt="My bots with their balance and result" loading="lazy" data-zoom data-cursor="Zoom in"></div><figcaption>Follow your bots</figcaption></figure>
   </div>
   <p class="wrap credit caption">Bot characters by Oleksandr, our graphic designer</p>
 
@@ -187,7 +204,7 @@
       <div class="csec__label"><span>Outcome</span><i></i></div>
       <div class="csec__body" style="position:relative">
         <h2 class="h-l" data-split>Released, then closed</h2>
-        <p data-reveal>The first release went live as an early version, <span class="hl">with the diary in it</span>. Later the investors changed their plans, and the project closed in 2025. I don’t have any numbers to show.</p>
+        <p data-reveal>The first release went live as an early version, <span class="hl">with the diary in it</span>. Real traders used it, and the product had its own Discord community. Later the investors changed their plans, and the project closed in 2025. I don’t have any numbers to show.</p>
       </div>
     </div>
   </section>
