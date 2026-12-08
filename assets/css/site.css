@@ -1688,3 +1688,13 @@ a.next-case__in:hover .next-case__card--research .notes i:nth-child(even) { tran
   .flows__row { overflow-x: auto; }
   .flows__row img { width: 980px; max-width: none; }
 }
+.phone__scr { position: relative; width: 93.92%; margin: 3.04%; aspect-ratio: 375 / 812; border-radius: 14.8% / 6.63%; overflow: hidden; }
+.phone .phone__scr .phone__cta { position: absolute; left: 0; bottom: 0; width: 100%; animation: none; pointer-events: none; box-shadow: 0 -26px 22px -6px #0F0F10; }
+.phone .phone__scr img { width: 100%; height: auto; margin: 0; aspect-ratio: auto; border-radius: 0; object-fit: fill; animation: screen-scroll 18s ease-in-out infinite; }
+.phone--scroll:hover .phone__scr img { animation-play-state: paused; }
+@keyframes screen-scroll { 0%, 12% { transform: translateY(0); } 45%, 57% { transform: translateY(-57.6%); } 90%, 100% { transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) {
+  .phone .phone__scr img { animation: none; }
+  .phone .phone__scr .phone__cta { position: sticky; }
+  .phone__scr { overflow-y: auto; }
+}
