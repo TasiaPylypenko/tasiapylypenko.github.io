@@ -266,20 +266,36 @@
     if (!row) { preview.classList.remove('is-on'); return; }
     var key = row.getAttribute('data-cover');
     $$('.cover', preview).forEach(function (c) { c.classList.toggle('is-on', c.getAttribute('data-cover') === key); });
-    if (!preview.classList.contains('is-on')) { px = mx; py = my; }
+    if (!preview.classList.contains('is-on')) { px = Math.min(mx, limitX); py = my; }
     preview.classList.add('is-on');
   }
+  var limitX = Infinity;
+  function nameZone(el) {
+    var row = el && el.closest ? el.closest('.index__row') : null;
+    if (!row) return null;
+    var desc = $('.index__desc', row);
+    var dr = desc ? desc.getBoundingClientRect() : null;
+    var rr = row.getBoundingClientRect();
+    if (dr && dr.left > rr.left + 120) {
+      if (mx > dr.left - 24) return null;
+      limitX = dr.left - 260;
+    } else {
+      if (dr && my > dr.top - 8) return null;
+      limitX = Infinity;
+    }
+    return row;
+  }
+  function checkRow() {
+    if (!preview || mx < 0) return;
+    setRow(nameZone(document.elementFromPoint(mx, my)));
+  }
   if (preview) {
+    document.addEventListener('mousemove', checkRow, { passive: true });
     rows.forEach(function (row) {
-      row.addEventListener('mouseenter', function () { setRow(row); });
       row.addEventListener('mouseleave', function () { if (activeRow === row) setRow(null); });
     });
   }
-  window.addEventListener('scroll', perFrame(function () {
-    if (mx < 0) return;
-    var el = document.elementFromPoint(mx, my);
-    setRow(el && el.closest ? el.closest('.index__row') : null);
-  }), { passive: true });
+  window.addEventListener('scroll', perFrame(checkRow), { passive: true });
 
   var product = $('.hero__word--product');
   var designer = $('.hero__word--designer');
@@ -310,7 +326,7 @@
     if (now > flashUntil && chip.textContent !== label) chip.textContent = label;
 
     if (preview) {
-      px = lerp(px, mx, 0.14); py = lerp(py, my, 0.14);
+      px = lerp(px, activeRow ? Math.min(mx, limitX) : mx, 0.14); py = lerp(py, my, 0.14);
       var vx = px - prevX; prevX = px;
       rot = lerp(rot, -4 + Math.max(-12, Math.min(12, vx * 0.6)), 0.12);
       scale = lerp(scale, activeRow ? 1 : 0.6, 0.14);

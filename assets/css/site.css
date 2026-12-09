@@ -1698,3 +1698,7 @@ a.next-case__in:hover .next-case__card--research .notes i:nth-child(even) { tran
   .phone .phone__scr .phone__cta { position: sticky; }
   .phone__scr { overflow-y: auto; }
 }
+.tnav[aria-current="page"]::after { height: 4px; }
+.tnav[aria-current="page"]:hover::after, .tnav[aria-current="page"]:focus-visible::after { height: 100%; }
+.index-more { margin-top: 40px; font-size: 22px; }
+@media (max-width: 860px) { .index-more { margin-top: 28px; font-size: 18px; } }
